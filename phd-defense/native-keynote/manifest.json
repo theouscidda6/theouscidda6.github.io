@@ -1,0 +1,34 @@
+{
+  "mg": {
+    "size": [
+      1024,
+      768
+    ],
+    "crop": [
+      190,
+      230,
+      770,
+      458
+    ],
+    "uuid": "3AF66C6D-4445-49D8-9490-DA8E82A55E9C",
+    "rawSha256": "ffa38fc1f88c06403fb23d75a8fd5ddfbf9535db7b704bbcdfbd38946a9bb95d",
+    "clicks": 7,
+    "originalPlayerSha256": "9efd5879016bc34c134786d5a150b441ca00f8b5aff176c7bf48f60d7dfca896"
+  },
+  "gmg": {
+    "size": [
+      1920,
+      1080
+    ],
+    "crop": [
+      0,
+      110,
+      1920,
+      820
+    ],
+    "uuid": "947FF58F-055A-4ECB-9BF9-5051FB75E2CB",
+    "rawSha256": "c2d733f4a8a3830cc221a437819a0b953c544d3da954dd6f3c78d0f8d75a248f",
+    "clicks": 14,
+    "originalPlayerSha256": "9efd5879016bc34c134786d5a150b441ca00f8b5aff176c7bf48f60d7dfca896"
+  }
+}

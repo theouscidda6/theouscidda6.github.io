@@ -1,0 +1,97 @@
+{
+  "kind": "mg",
+  "exactBoundaryContinuity": true,
+  "method": "Decode each MP4 to full-resolution RGB24 through FFmpeg. Compare every first and last frame byte-for-byte with its shared poster PNG. Compare adjacent clip last/first frame SHA256. No tolerance used for exactness.",
+  "results": [
+    {
+      "from": 0,
+      "to": 1,
+      "firstMatchesPosterExactly": true,
+      "lastMatchesPosterExactly": true,
+      "firstMaxChannelDifference": 0,
+      "firstMeanChannelDifference": 0.0,
+      "firstChangedPixels": 0,
+      "lastMaxChannelDifference": 0,
+      "decodedFirstFrameSha256": "e2378d27864522d7f9a826c68ee79a0413610e94f127e23e7085d11c4127e71b",
+      "decodedLastFrameSha256": "74d66b6f1f4ddc62a0a48f05d65991c36d6f499c196fe94d3423db2eab7957d9"
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "firstMatchesPosterExactly": true,
+      "lastMatchesPosterExactly": true,
+      "firstMaxChannelDifference": 0,
+      "firstMeanChannelDifference": 0.0,
+      "firstChangedPixels": 0,
+      "lastMaxChannelDifference": 0,
+      "decodedFirstFrameSha256": "74d66b6f1f4ddc62a0a48f05d65991c36d6f499c196fe94d3423db2eab7957d9",
+      "decodedLastFrameSha256": "6757d3a34df459bef7a87f729b848ce4ef6100d68b5e1f2389b857d1f32eeccb",
+      "previousClipEndEqualsCurrentStart": true
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "firstMatchesPosterExactly": true,
+      "lastMatchesPosterExactly": true,
+      "firstMaxChannelDifference": 0,
+      "firstMeanChannelDifference": 0.0,
+      "firstChangedPixels": 0,
+      "lastMaxChannelDifference": 0,
+      "decodedFirstFrameSha256": "6757d3a34df459bef7a87f729b848ce4ef6100d68b5e1f2389b857d1f32eeccb",
+      "decodedLastFrameSha256": "ccb6d08ea1861cdd840314c49d2269fbf25cf4dcdde754b8f281e8b937e7e229",
+      "previousClipEndEqualsCurrentStart": true
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "firstMatchesPosterExactly": true,
+      "lastMatchesPosterExactly": true,
+      "firstMaxChannelDifference": 0,
+      "firstMeanChannelDifference": 0.0,
+      "firstChangedPixels": 0,
+      "lastMaxChannelDifference": 0,
+      "decodedFirstFrameSha256": "ccb6d08ea1861cdd840314c49d2269fbf25cf4dcdde754b8f281e8b937e7e229",
+      "decodedLastFrameSha256": "5baaf454a639b6e9857c624c98db6f1b391c88c5cb2b25425a5b5571d8cb2af4",
+      "previousClipEndEqualsCurrentStart": true
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "firstMatchesPosterExactly": true,
+      "lastMatchesPosterExactly": true,
+      "firstMaxChannelDifference": 0,
+      "firstMeanChannelDifference": 0.0,
+      "firstChangedPixels": 0,
+      "lastMaxChannelDifference": 0,
+      "decodedFirstFrameSha256": "5baaf454a639b6e9857c624c98db6f1b391c88c5cb2b25425a5b5571d8cb2af4",
+      "decodedLastFrameSha256": "d0a0f787f7dc04bdda5cd05224b6097c8352de56373bf0cf17811627c4d4a082",
+      "previousClipEndEqualsCurrentStart": true
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "firstMatchesPosterExactly": true,
+      "lastMatchesPosterExactly": true,
+      "firstMaxChannelDifference": 0,
+      "firstMeanChannelDifference": 0.0,
+      "firstChangedPixels": 0,
+      "lastMaxChannelDifference": 0,
+      "decodedFirstFrameSha256": "d0a0f787f7dc04bdda5cd05224b6097c8352de56373bf0cf17811627c4d4a082",
+      "decodedLastFrameSha256": "a570fd840a953cde5e18d829ead7151b5cbc5a1ce176aff2174d79930a1812bc",
+      "previousClipEndEqualsCurrentStart": true
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "firstMatchesPosterExactly": true,
+      "lastMatchesPosterExactly": true,
+      "firstMaxChannelDifference": 0,
+      "firstMeanChannelDifference": 0.0,
+      "firstChangedPixels": 0,
+      "lastMaxChannelDifference": 0,
+      "decodedFirstFrameSha256": "a570fd840a953cde5e18d829ead7151b5cbc5a1ce176aff2174d79930a1812bc",
+      "decodedLastFrameSha256": "93ef6ba5420ad7a47debd9403bc5da8b7de18ab5caaf8800b61791958a25ac2d",
+      "previousClipEndEqualsCurrentStart": true
+    }
+  ]
+}

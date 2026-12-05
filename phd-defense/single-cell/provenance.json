@@ -1,0 +1,55 @@
+{
+  "source": "vf_reading_group.key",
+  "sourceSlide": 17,
+  "adaptation": "Original membrane/contour vectors preserved. Solid nucleus bitmap replaced by its exact native clipping path and fill. New panoramic composition, sequencing illustration and motion.",
+  "assets": [
+    {
+      "file": "source-cell-1.svg",
+      "originalTexture": "s17-p011.svg",
+      "originalSha256": "ea94bfedae308e5d45cf3852a66ac5a70273d50b5dad6dc1ec8c12b1f08a8f48",
+      "sha256": "be432028340b597d718be87dec65f611978b4e45042b4ed42e2a08c7882073c5"
+    },
+    {
+      "file": "source-cell-2.svg",
+      "originalTexture": "s17-p012.svg",
+      "originalSha256": "e21546923abe087e42c589f3c36fedc12e80600acd95cbd72622508c1a4498b7",
+      "sha256": "5bffb427a92c32a303fc7e77a3f0343ba884c96a33fee2aa7073a7cae3206853"
+    },
+    {
+      "file": "source-cell-3.svg",
+      "originalTexture": "s17-p013.svg",
+      "originalSha256": "d278eb3edad0b0e7e72e2aba679d6403bd09588afa6bdad926673207938dae15",
+      "sha256": "2be74955084d6cf1db6f22356ba43e983862e7993e0d61f53c1cd811d4d09fc4"
+    },
+    {
+      "file": "source-cell-4.svg",
+      "originalTexture": "s17-p014.svg",
+      "originalSha256": "fff333631adffbd5aafa9ddd6d4d0f2de2246c4355ae2f9d73fc40d8fd7f3a66",
+      "sha256": "e6888d6170f97c25550c23a96bd6b307ddbd6c22bbc49e09a5587cac45c9589f"
+    },
+    {
+      "file": "target-cell-1.svg",
+      "originalTexture": "s17-p028.svg",
+      "originalSha256": "7c2533aea696e0d9e427eee45becc3f6a6a2fc8c2cd57172281b0ff303de3bc8",
+      "sha256": "0a80a822560fac257d42aa4eacb39656760392dc69d0d01f3d0833e17e417a99"
+    },
+    {
+      "file": "target-cell-2.svg",
+      "originalTexture": "s17-p029.svg",
+      "originalSha256": "1a06eba935cbd5a08a697901a1b298fbcddeaad46cc990f6d83896924df5c69c",
+      "sha256": "ea493fabc24c0fbed14314b161c7cc5219f53beeb5aff298d68294f0589d4702"
+    },
+    {
+      "file": "target-cell-3.svg",
+      "originalTexture": "s17-p030.svg",
+      "originalSha256": "e1e8c3ed9bd9bb7a637a948ea18641d8bbd198aa775d93ca140c5e8f0c30c7ff",
+      "sha256": "888edbf5a48d97f528a58200e3d09b6ad5f9e1f796cd0d1606a8351ae3871342"
+    },
+    {
+      "file": "target-cell-4.svg",
+      "originalTexture": "s17-p031.svg",
+      "originalSha256": "c3bc5b18b7283bfc3ee4fb95ce586401e3dd3452deaa96ad5c6346816fa47e31",
+      "sha256": "5eb6bf74ec4fddf6ba404d9dd5f3f24daa87968b5e10024047c2118f0a6d2676"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "kind": "mg",
+  "fps": 60,
+  "width": 1024,
+  "height": 768,
+  "crop": [
+    190,
+    230,
+    770,
+    458
+  ],
+  "stateCount": 8,
+  "states": [
+    {
+      "state": 0,
+      "src": "state-00.png",
+      "sourceFrame": 120,
+      "sha256": "7f4334732576e810464b5971df679542d7b96dd9ee9967d6e8963c4c8e68c8bc"
+    },
+    {
+      "state": 1,
+      "src": "state-01.png",
+      "sourceFrame": 241,
+      "sha256": "b31eda34cf591b6ba9712ccf63978c9d2251f02e3af904fe1fa9ecee6cb28f63"
+    },
+    {
+      "state": 2,
+      "src": "state-02.png",
+      "sourceFrame": 363,
+      "sha256": "5ae44e1fffb1a2603d1a0e7c33a44c9453f766d929c554a4c55d3b9c23fd01aa"
+    },
+    {
+      "state": 3,
+      "src": "state-03.png",
+      "sourceFrame": 603,
+      "sha256": "a6787fce4e3d6a3998510565908b116e493fe49c71fe0fc93d527a5484bf716f"
+    },
+    {
+      "state": 4,
+      "src": "state-04.png",
+      "sourceFrame": 724,
+      "sha256": "7ba795e2f4d877c3600158ff08df956b0d88200f9ec3f3de4ca05659c3ad7d2e"
+    },
+    {
+      "state": 5,
+      "src": "state-05.png",
+      "sourceFrame": 1024,
+      "sha256": "471750efd782026ccbb655bb5b5b44a6c08afc6266fc427e5c4ddee286d23e9b"
+    },
+    {
+      "state": 6,
+      "src": "state-06.png",
+      "sourceFrame": 1146,
+      "sha256": "805aea10667430250afe4f3d0680f3987aa5a5f422ff68edcb4eff59f0ed9dae"
+    },
+    {
+      "state": 7,
+      "src": "state-07.png",
+      "sourceFrame": 1268,
+      "sha256": "4e7ca73df9dd616c14ccdb87263455876f2dca7bbd69862fbc07e3dd2a347898"
+    }
+  ],
+  "steps": [
+    {
+      "from": 0,
+      "to": 1,
+      "src": "00-01.mp4",
+      "duration": 2.033333333333333,
+      "posterStart": "state-00.png",
+      "posterEnd": "state-01.png",
+      "sourceStartFrame": 120,
+      "sourceEndFrame": 241,
+      "frames": 122,
+      "nativeEventDuration": 2,
+      "nativeEventStartTime": 2,
+      "nativeEventEndTime": 4
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "src": "01-02.mp4",
+      "duration": 0.06666666666666667,
+      "posterStart": "state-01.png",
+      "posterEnd": "state-02.png",
+      "sourceStartFrame": 360,
+      "sourceEndFrame": 363,
+      "frames": 4,
+      "nativeEventDuration": 0.03,
+      "nativeEventStartTime": 6,
+      "nativeEventEndTime": 6.03
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "src": "02-03.mp4",
+      "duration": 2.05,
+      "posterStart": "state-02.png",
+      "posterEnd": "state-03.png",
+      "sourceStartFrame": 481,
+      "sourceEndFrame": 603,
+      "frames": 123,
+      "nativeEventDuration": 2,
+      "nativeEventStartTime": 8.030000000000001,
+      "nativeEventEndTime": 10.030000000000001
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "src": "03-04.mp4",
+      "duration": 0.06666666666666667,
+      "posterStart": "state-03.png",
+      "posterEnd": "state-04.png",
+      "sourceStartFrame": 721,
+      "sourceEndFrame": 724,
+      "frames": 4,
+      "nativeEventDuration": 0.01,
+      "nativeEventStartTime": 12.030000000000001,
+      "nativeEventEndTime": 12.040000000000001
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "src": "04-05.mp4",
+      "duration": 3.05,
+      "posterStart": "state-04.png",
+      "posterEnd": "state-05.png",
+      "sourceStartFrame": 842,
+      "sourceEndFrame": 1024,
+      "frames": 183,
+      "nativeEventDuration": 3.01,
+      "nativeEventStartTime": 14.040000000000001,
+      "nativeEventEndTime": 17.05
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "src": "05-06.mp4",
+      "duration": 0.06666666666666667,
+      "posterStart": "state-05.png",
+      "posterEnd": "state-06.png",
+      "sourceStartFrame": 1143,
+      "sourceEndFrame": 1146,
+      "frames": 4,
+      "nativeEventDuration": 0.02,
+      "nativeEventStartTime": 19.05,
+      "nativeEventEndTime": 19.07
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "src": "06-07.mp4",
+      "duration": 0.08333333333333333,
+      "posterStart": "state-06.png",
+      "posterEnd": "state-07.png",
+      "sourceStartFrame": 1264,
+      "sourceEndFrame": 1268,
+      "frames": 5,
+      "nativeEventDuration": 0.04,
+      "nativeEventStartTime": 21.07,
+      "nativeEventEndTime": 21.11
+    }
+  ],
+  "provenance": {
+    "size": [
+      1024,
+      768
+    ],
+    "crop": [
+      190,
+      230,
+      770,
+      458
+    ],
+    "sourceSlide": 4,
+    "nativeMovie": "mg-native.m4v",
+    "nativeMovieSha256": "0336432098f214e7cd4760c246d6089a86e9d3b240d08e631ba38ae2fcc91067",
+    "method": "Keynote native-size 60 fps H264 export. Movie decoded directly to YUV420p; source colours/canvas/trajectories unchanged. Manual groups use recursive native event timing and measured settled boundary frames. External 2s autoplay holds removed; all internal native delays retained. Initial settled frame of each clip uses the preceding exact canonical source end frame; endpoints encoded as deterministic I frames. Constant QP8 H264 High, BT709 limited range. No RGB roundtrip in video encoding."
+  }
+}

@@ -1,0 +1,319 @@
+{
+  "kind": "gmg",
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "crop": [
+    0,
+    110,
+    1920,
+    820
+  ],
+  "stateCount": 15,
+  "states": [
+    {
+      "state": 0,
+      "src": "state-00.png",
+      "sourceFrame": 120,
+      "sha256": "ae2365f279ede39da889bc36e12041cbe5fe73d6d1541508d367c9c2e7bdb634"
+    },
+    {
+      "state": 1,
+      "src": "state-01.png",
+      "sourceFrame": 183,
+      "sha256": "6044ed55860cec4bf258e471e3ea1569f55c5f6dfb096a910df566e26d875c7a"
+    },
+    {
+      "state": 2,
+      "src": "state-02.png",
+      "sourceFrame": 663,
+      "sha256": "0c36207cd65b18ea526b40f6031d2c84ccd86672ff318203b26cddd775775d9c"
+    },
+    {
+      "state": 3,
+      "src": "state-03.png",
+      "sourceFrame": 843,
+      "sha256": "38bbb67ca210892f4228670efcbea8e8e62fc06eb6f72bd50280f23e06af9eaa"
+    },
+    {
+      "state": 4,
+      "src": "state-04.png",
+      "sourceFrame": 1023,
+      "sha256": "d02fa0c074037bd9283c70f3dac7d99deb36b907dfe28543502a4d20e0990f04"
+    },
+    {
+      "state": 5,
+      "src": "state-05.png",
+      "sourceFrame": 1203,
+      "sha256": "294adefd92ba9fc9907f71652dd4ed687836216ffbbc42742cc30b3afa60ba24"
+    },
+    {
+      "state": 6,
+      "src": "state-06.png",
+      "sourceFrame": 1384,
+      "sha256": "233ea00682e8132ba07aa4f9f4781c560db58268edff28bdd5b7a8990caf5d29"
+    },
+    {
+      "state": 7,
+      "src": "state-07.png",
+      "sourceFrame": 1564,
+      "sha256": "933968e59638e9b3fcfa1ba2daa61c5de60b4b414f04dc6d75da4bd747a945e3"
+    },
+    {
+      "state": 8,
+      "src": "state-08.png",
+      "sourceFrame": 1870,
+      "sha256": "0ccc0055033c975aaaee20664ea0a9d7707580c0d23e142569ce1b563b66a116"
+    },
+    {
+      "state": 9,
+      "src": "state-09.png",
+      "sourceFrame": 2050,
+      "sha256": "22ca4722e8a3ce8c09eccebde49ab54d4cc273f4280ceff74091229063a9f76f"
+    },
+    {
+      "state": 10,
+      "src": "state-10.png",
+      "sourceFrame": 2175,
+      "sha256": "728780751857f48bc1eefd67995847506aa6a00302dc5065321205bc81dc4512"
+    },
+    {
+      "state": 11,
+      "src": "state-11.png",
+      "sourceFrame": 2655,
+      "sha256": "757afeeb712b966c417c3ec60ca718378fd8fb79d995d715650d0aef9d075382"
+    },
+    {
+      "state": 12,
+      "src": "state-12.png",
+      "sourceFrame": 2955,
+      "sha256": "8b66d252ce243af10c1769b05caf9cfa5df4de58030af53ddf4ea96445d06de9"
+    },
+    {
+      "state": 13,
+      "src": "state-13.png",
+      "sourceFrame": 3136,
+      "sha256": "01ba9a163fb8476fde643b7f2b7dbd03a1be73f9adf87354ae947357fe3a2bad"
+    },
+    {
+      "state": 14,
+      "src": "state-14.png",
+      "sourceFrame": 3377,
+      "sha256": "2e945061abb9420ae3fa5d52b56fe93932195818b8ab8a5db1bbfd25c2aab987"
+    }
+  ],
+  "steps": [
+    {
+      "from": 0,
+      "to": 1,
+      "src": "00-01.mp4",
+      "duration": 1.0666666666666667,
+      "posterStart": "state-00.png",
+      "posterEnd": "state-01.png",
+      "sourceStartFrame": 120,
+      "sourceEndFrame": 183,
+      "frames": 64,
+      "nativeEventDuration": 1.03,
+      "nativeEventStartTime": 2,
+      "nativeEventEndTime": 3.0300000000000002
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "src": "01-02.mp4",
+      "duration": 6.05,
+      "posterStart": "state-01.png",
+      "posterEnd": "state-02.png",
+      "sourceStartFrame": 301,
+      "sourceEndFrame": 663,
+      "frames": 363,
+      "nativeEventDuration": 6,
+      "nativeEventStartTime": 5.03,
+      "nativeEventEndTime": 11.030000000000001
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "src": "02-03.mp4",
+      "duration": 1.05,
+      "posterStart": "state-02.png",
+      "posterEnd": "state-03.png",
+      "sourceStartFrame": 781,
+      "sourceEndFrame": 843,
+      "frames": 63,
+      "nativeEventDuration": 1,
+      "nativeEventStartTime": 13.030000000000001,
+      "nativeEventEndTime": 14.030000000000001
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "src": "03-04.mp4",
+      "duration": 1.05,
+      "posterStart": "state-03.png",
+      "posterEnd": "state-04.png",
+      "sourceStartFrame": 961,
+      "sourceEndFrame": 1023,
+      "frames": 63,
+      "nativeEventDuration": 1,
+      "nativeEventStartTime": 16.03,
+      "nativeEventEndTime": 17.03
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "src": "04-05.mp4",
+      "duration": 1.05,
+      "posterStart": "state-04.png",
+      "posterEnd": "state-05.png",
+      "sourceStartFrame": 1141,
+      "sourceEndFrame": 1203,
+      "frames": 63,
+      "nativeEventDuration": 1,
+      "nativeEventStartTime": 19.03,
+      "nativeEventEndTime": 20.03
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "src": "05-06.mp4",
+      "duration": 1.0666666666666667,
+      "posterStart": "state-05.png",
+      "posterEnd": "state-06.png",
+      "sourceStartFrame": 1321,
+      "sourceEndFrame": 1384,
+      "frames": 64,
+      "nativeEventDuration": 1.01,
+      "nativeEventStartTime": 22.03,
+      "nativeEventEndTime": 23.040000000000003
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "src": "06-07.mp4",
+      "duration": 1.05,
+      "posterStart": "state-06.png",
+      "posterEnd": "state-07.png",
+      "sourceStartFrame": 1502,
+      "sourceEndFrame": 1564,
+      "frames": 63,
+      "nativeEventDuration": 1.01,
+      "nativeEventStartTime": 25.040000000000003,
+      "nativeEventEndTime": 26.050000000000004
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "src": "07-08.mp4",
+      "duration": 3.1333333333333333,
+      "posterStart": "state-07.png",
+      "posterEnd": "state-08.png",
+      "sourceStartFrame": 1683,
+      "sourceEndFrame": 1870,
+      "frames": 188,
+      "nativeEventDuration": 3.089999999999998,
+      "nativeEventStartTime": 28.050000000000004,
+      "nativeEventEndTime": 31.14
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "src": "08-09.mp4",
+      "duration": 1.05,
+      "posterStart": "state-08.png",
+      "posterEnd": "state-09.png",
+      "sourceStartFrame": 1988,
+      "sourceEndFrame": 2050,
+      "frames": 63,
+      "nativeEventDuration": 1.01,
+      "nativeEventStartTime": 33.14,
+      "nativeEventEndTime": 34.15
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "src": "09-10.mp4",
+      "duration": 0.11666666666666667,
+      "posterStart": "state-09.png",
+      "posterEnd": "state-10.png",
+      "sourceStartFrame": 2169,
+      "sourceEndFrame": 2175,
+      "frames": 7,
+      "nativeEventDuration": 0.08,
+      "nativeEventStartTime": 36.15,
+      "nativeEventEndTime": 36.23
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "src": "10-11.mp4",
+      "duration": 6.05,
+      "posterStart": "state-10.png",
+      "posterEnd": "state-11.png",
+      "sourceStartFrame": 2293,
+      "sourceEndFrame": 2655,
+      "frames": 363,
+      "nativeEventDuration": 6,
+      "nativeEventStartTime": 38.23,
+      "nativeEventEndTime": 44.23
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "src": "11-12.mp4",
+      "duration": 3.05,
+      "posterStart": "state-11.png",
+      "posterEnd": "state-12.png",
+      "sourceStartFrame": 2773,
+      "sourceEndFrame": 2955,
+      "frames": 183,
+      "nativeEventDuration": 3,
+      "nativeEventStartTime": 46.23,
+      "nativeEventEndTime": 49.23
+    },
+    {
+      "from": 12,
+      "to": 13,
+      "src": "12-13.mp4",
+      "duration": 1.0666666666666667,
+      "posterStart": "state-12.png",
+      "posterEnd": "state-13.png",
+      "sourceStartFrame": 3073,
+      "sourceEndFrame": 3136,
+      "frames": 64,
+      "nativeEventDuration": 1.01,
+      "nativeEventStartTime": 51.23,
+      "nativeEventEndTime": 52.239999999999995
+    },
+    {
+      "from": 13,
+      "to": 14,
+      "src": "13-14.mp4",
+      "duration": 2.066666666666667,
+      "posterStart": "state-13.png",
+      "posterEnd": "state-14.png",
+      "sourceStartFrame": 3254,
+      "sourceEndFrame": 3377,
+      "frames": 124,
+      "nativeEventDuration": 2.0199999999999996,
+      "nativeEventStartTime": 54.239999999999995,
+      "nativeEventEndTime": 56.25999999999999
+    }
+  ],
+  "provenance": {
+    "size": [
+      1920,
+      1080
+    ],
+    "crop": [
+      0,
+      110,
+      1920,
+      820
+    ],
+    "sourceSlide": 1,
+    "nativeMovie": "gmg-native.m4v",
+    "nativeMovieSha256": "772adfc033da61e76ed0be5f05ad5a833e0b12ca034fc1581efd7acadbea99a2",
+    "method": "Keynote native-size 60 fps H264 export. Movie decoded directly to YUV420p; source colours/canvas/trajectories unchanged. Manual groups use recursive native event timing and measured settled boundary frames. External 2s autoplay holds removed; all internal native delays retained. Initial settled frame of each clip uses the preceding exact canonical source end frame; endpoints encoded as deterministic I frames. Constant QP8 H264 High, BT709 limited range. No RGB roundtrip in video encoding."
+  }
+}

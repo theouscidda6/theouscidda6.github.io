@@ -1,0 +1,58 @@
+{
+  "kind": "genot",
+  "exactBoundaryContinuity": true,
+  "method": "Decode each MP4 to full-resolution RGB24 through FFmpeg. Compare every first and last frame byte-for-byte with its shared poster PNG. Compare adjacent clip last/first frame SHA256. No tolerance used for exactness.",
+  "results": [
+    {
+      "from": 0,
+      "to": 1,
+      "firstMatchesPosterExactly": true,
+      "lastMatchesPosterExactly": true,
+      "firstMaxChannelDifference": 0,
+      "firstMeanChannelDifference": 0.0,
+      "firstChangedPixels": 0,
+      "lastMaxChannelDifference": 0,
+      "decodedFirstFrameSha256": "85618df0b58977c88e92ace123c08f0a8663c5f9497ea6d2f7d156bc7b053906",
+      "decodedLastFrameSha256": "cbbf427ea3e6e8ce7c147f5419abc8a4214a1a18d272b7a08c43b1c0ea22693d"
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "firstMatchesPosterExactly": true,
+      "lastMatchesPosterExactly": true,
+      "firstMaxChannelDifference": 0,
+      "firstMeanChannelDifference": 0.0,
+      "firstChangedPixels": 0,
+      "lastMaxChannelDifference": 0,
+      "decodedFirstFrameSha256": "cbbf427ea3e6e8ce7c147f5419abc8a4214a1a18d272b7a08c43b1c0ea22693d",
+      "decodedLastFrameSha256": "9cc059a2567da9ab4a37dad0f4beb2d4de11815e760288e816246017af799760",
+      "previousClipEndEqualsCurrentStart": true
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "firstMatchesPosterExactly": true,
+      "lastMatchesPosterExactly": true,
+      "firstMaxChannelDifference": 0,
+      "firstMeanChannelDifference": 0.0,
+      "firstChangedPixels": 0,
+      "lastMaxChannelDifference": 0,
+      "decodedFirstFrameSha256": "9cc059a2567da9ab4a37dad0f4beb2d4de11815e760288e816246017af799760",
+      "decodedLastFrameSha256": "46f4f502668ce80b455af4a10a4239512060f01c235ffed7d2b58dad2aad1844",
+      "previousClipEndEqualsCurrentStart": true
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "firstMatchesPosterExactly": true,
+      "lastMatchesPosterExactly": true,
+      "firstMaxChannelDifference": 0,
+      "firstMeanChannelDifference": 0.0,
+      "firstChangedPixels": 0,
+      "lastMaxChannelDifference": 0,
+      "decodedFirstFrameSha256": "46f4f502668ce80b455af4a10a4239512060f01c235ffed7d2b58dad2aad1844",
+      "decodedLastFrameSha256": "166dadf783c0cf211ba98adb0cb5e42ed96c170a9d8fa63b09b93556cbe92550",
+      "previousClipEndEqualsCurrentStart": true
+    }
+  ]
+}

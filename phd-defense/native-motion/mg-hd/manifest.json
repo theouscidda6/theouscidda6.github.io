@@ -1,0 +1,179 @@
+{
+  "kind": "mg",
+  "fps": 60,
+  "width": 2166,
+  "height": 1288,
+  "crop": [
+    0,
+    0,
+    2166,
+    1288
+  ],
+  "stateCount": 8,
+  "states": [
+    {
+      "state": 0,
+      "sourceFrame": 120,
+      "src": "state-00.png",
+      "sha256": "218f12d2cd7fbd6f123a5a28071a062ca039c0b8f4ae623842116938867cb0fa"
+    },
+    {
+      "state": 1,
+      "sourceFrame": 241,
+      "src": "state-01.png",
+      "sha256": "864accf68312572aec85f36877a9a909ef75df072e29ef43c6d38b4020a96b79"
+    },
+    {
+      "state": 2,
+      "sourceFrame": 363,
+      "src": "state-02.png",
+      "sha256": "e6f0946133c3b85f20759861347fcec913788ed37e7fe1d76f1a45616504773e"
+    },
+    {
+      "state": 3,
+      "sourceFrame": 603,
+      "src": "state-03.png",
+      "sha256": "adb54d11dd44a10d406410a58ec47001a69dcc333a47685d69139cb45edaeacb"
+    },
+    {
+      "state": 4,
+      "sourceFrame": 724,
+      "src": "state-04.png",
+      "sha256": "bd937dfa540d4990020c33466960ac5f3aad419123977123dfd76cd8d4f04721"
+    },
+    {
+      "state": 5,
+      "sourceFrame": 1024,
+      "src": "state-05.png",
+      "sha256": "e50cf24d6cdfb1aef31c53ffac7310edb4074645f7ab308c47d0d89a2cfc7431"
+    },
+    {
+      "state": 6,
+      "sourceFrame": 1146,
+      "src": "state-06.png",
+      "sha256": "7df3d2d01c8071159680e2ff39aff2e4c60907b47993c7e4f1c0de4cafd9a09f"
+    },
+    {
+      "state": 7,
+      "sourceFrame": 1268,
+      "src": "state-07.png",
+      "sha256": "a98d4090a985cf5c43285c29f9f916d6ec5e0bb0b21fde7ee0da6c8e6dbc38c5"
+    }
+  ],
+  "steps": [
+    {
+      "from": 0,
+      "to": 1,
+      "src": "00-01.mp4",
+      "duration": 2.033333333333333,
+      "posterStart": "state-00.png",
+      "posterEnd": "state-01.png",
+      "sourceStartFrame": 120,
+      "sourceEndFrame": 241,
+      "frames": 122,
+      "nativeEventDuration": 2,
+      "nativeEventStartTime": 2,
+      "nativeEventEndTime": 4
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "src": "01-02.mp4",
+      "duration": 0.06666666666666667,
+      "posterStart": "state-01.png",
+      "posterEnd": "state-02.png",
+      "sourceStartFrame": 360,
+      "sourceEndFrame": 363,
+      "frames": 4,
+      "nativeEventDuration": 0.03,
+      "nativeEventStartTime": 6,
+      "nativeEventEndTime": 6.03
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "src": "02-03.mp4",
+      "duration": 2.05,
+      "posterStart": "state-02.png",
+      "posterEnd": "state-03.png",
+      "sourceStartFrame": 481,
+      "sourceEndFrame": 603,
+      "frames": 123,
+      "nativeEventDuration": 2,
+      "nativeEventStartTime": 8.030000000000001,
+      "nativeEventEndTime": 10.030000000000001
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "src": "03-04.mp4",
+      "duration": 0.06666666666666667,
+      "posterStart": "state-03.png",
+      "posterEnd": "state-04.png",
+      "sourceStartFrame": 721,
+      "sourceEndFrame": 724,
+      "frames": 4,
+      "nativeEventDuration": 0.01,
+      "nativeEventStartTime": 12.030000000000001,
+      "nativeEventEndTime": 12.040000000000001
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "src": "04-05.mp4",
+      "duration": 3.05,
+      "posterStart": "state-04.png",
+      "posterEnd": "state-05.png",
+      "sourceStartFrame": 842,
+      "sourceEndFrame": 1024,
+      "frames": 183,
+      "nativeEventDuration": 3.01,
+      "nativeEventStartTime": 14.040000000000001,
+      "nativeEventEndTime": 17.05
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "src": "05-06.mp4",
+      "duration": 0.06666666666666667,
+      "posterStart": "state-05.png",
+      "posterEnd": "state-06.png",
+      "sourceStartFrame": 1143,
+      "sourceEndFrame": 1146,
+      "frames": 4,
+      "nativeEventDuration": 0.02,
+      "nativeEventStartTime": 19.05,
+      "nativeEventEndTime": 19.07
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "src": "06-07.mp4",
+      "duration": 0.08333333333333333,
+      "posterStart": "state-06.png",
+      "posterEnd": "state-07.png",
+      "sourceStartFrame": 1264,
+      "sourceEndFrame": 1268,
+      "frames": 5,
+      "nativeEventDuration": 0.04,
+      "nativeEventStartTime": 21.07,
+      "nativeEventEndTime": 21.11
+    }
+  ],
+  "provenance": {
+    "source": "monge_gap.key, slide 4",
+    "canvas": [
+      2880,
+      2160
+    ],
+    "keynotePreset": "2160p, FPS60",
+    "sourceMovieSha256": "86a98ef3d465f9d70870f27932b6d353b9442316248ba8375c6ac96684790ceb",
+    "sourceCrop": [
+      534,
+      646,
+      2166,
+      1288
+    ],
+    "method": "All seven original Keynote builds at their native speed. Strip autoplay delays, preserve intermediate timing, encode closed GOP transitions at constant QP13. Each clip opens on the preceding settled source frame."
+  }
+}

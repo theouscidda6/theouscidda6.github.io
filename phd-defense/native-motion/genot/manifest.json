@@ -1,0 +1,120 @@
+{
+  "kind": "genot",
+  "fps": 60,
+  "width": 1024,
+  "height": 768,
+  "crop": [
+    0,
+    0,
+    1024,
+    768
+  ],
+  "stateCount": 5,
+  "states": [
+    {
+      "state": 0,
+      "src": "state-00.png",
+      "sourceFrame": 120,
+      "sha256": "58a22e36597dc29efd44018a4cf94cf3359323aa3c4f476ad407a496a816d708"
+    },
+    {
+      "state": 1,
+      "src": "state-01.png",
+      "sourceFrame": 182,
+      "sha256": "91ecf0d5f40cb79d728f1ee212643c72d8754d35126c470a28eb46992e4cc7f9"
+    },
+    {
+      "state": 2,
+      "src": "state-02.png",
+      "sourceFrame": 363,
+      "sha256": "0d8d926bc27ecd2e311fbdc32d30323b4b8711e5ac40c05b4d76463aaf76d5e7"
+    },
+    {
+      "state": 3,
+      "src": "state-03.png",
+      "sourceFrame": 544,
+      "sha256": "82db49ff7306ce1fbd9130b585d7995aba32abc5324808f6cb2a2a8fb19bb149"
+    },
+    {
+      "state": 4,
+      "src": "state-04.png",
+      "sourceFrame": 667,
+      "sha256": "3cad008d10d75c91b528d0d9a18ba0e4df7053ec76090dd90d3bd856c73d7570"
+    }
+  ],
+  "steps": [
+    {
+      "from": 0,
+      "to": 1,
+      "src": "00-01.mp4",
+      "duration": 1.05,
+      "posterStart": "state-00.png",
+      "posterEnd": "state-01.png",
+      "sourceStartFrame": 120,
+      "sourceEndFrame": 182,
+      "frames": 63,
+      "nativeEventDuration": 1.01,
+      "nativeEventStartTime": 2,
+      "nativeEventEndTime": 3.01
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "src": "01-02.mp4",
+      "duration": 1.0666666666666667,
+      "posterStart": "state-01.png",
+      "posterEnd": "state-02.png",
+      "sourceStartFrame": 300,
+      "sourceEndFrame": 363,
+      "frames": 64,
+      "nativeEventDuration": 1.01,
+      "nativeEventStartTime": 5.01,
+      "nativeEventEndTime": 6.02
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "src": "02-03.mp4",
+      "duration": 1.0666666666666667,
+      "posterStart": "state-02.png",
+      "posterEnd": "state-03.png",
+      "sourceStartFrame": 481,
+      "sourceEndFrame": 544,
+      "frames": 64,
+      "nativeEventDuration": 1.02,
+      "nativeEventStartTime": 8.02,
+      "nativeEventEndTime": 9.04
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "src": "03-04.mp4",
+      "duration": 0.1,
+      "posterStart": "state-03.png",
+      "posterEnd": "state-04.png",
+      "sourceStartFrame": 662,
+      "sourceEndFrame": 667,
+      "frames": 6,
+      "nativeEventDuration": 0.05,
+      "nativeEventStartTime": 11.04,
+      "nativeEventEndTime": 11.09
+    }
+  ],
+  "provenance": {
+    "size": [
+      1024,
+      768
+    ],
+    "crop": [
+      0,
+      0,
+      1024,
+      768
+    ],
+    "sourceKeynote": "genot_anim.key",
+    "sourceSlide": 1,
+    "nativeMovie": "genot-native.m4v",
+    "nativeMovieSha256": "6fb031e5119512eec9fb0070775b44adcbf45edb2e9bd9459218ab2aec16b95e",
+    "method": "Keynote native-size 60 fps H264 export. Movie decoded directly to YUV420p; source colours/canvas/trajectories unchanged. Manual groups use recursive native event timing and measured settled boundary frames. External 2s autoplay holds removed; all internal native delays retained. Initial settled frame of each clip uses the preceding exact canonical source end frame; endpoints encoded as deterministic I frames. Constant QP8 H264 High, BT709 limited range. No RGB roundtrip in video encoding."
+  }
+}
