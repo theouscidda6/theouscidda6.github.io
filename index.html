@@ -24,28 +24,42 @@
       letter-spacing: -.035em;
       line-height: 1.08;
     }
-    nav { display: flex; justify-content: center; gap: clamp(.35rem, 2vw, .75rem); margin-top: 1.25rem; }
-    nav a {
-      width: clamp(3.45rem, 17vw, 4.15rem);
-      aspect-ratio: 1;
-      border-radius: .8rem;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: .35rem;
-      text-decoration: none;
-      font-size: .85rem;
-      line-height: 1;
+    nav {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: clamp(.45rem, 2vw, .85rem);
+      margin-top: 1.45rem;
     }
-    nav svg, .monogram { display: block; width: 1.35rem; height: 1.35rem; }
-    .monogram { font: bold 1.35rem/1 Arial, sans-serif; letter-spacing: -.06em; }
-    .scholar { background: #dceadf; color: #285841; }
-    .linkedin { background: #dceaf6; color: #18557b; }
-    .github { background: #e8e2f1; color: #534369; }
-    .email { background: #f5e2d6; color: #743f2a; }
-    nav a:hover, nav a:focus-visible { box-shadow: inset 0 0 0 1px currentColor; }
-    nav a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    nav a {
+      box-sizing: border-box;
+      aspect-ratio: 1;
+      display: grid;
+      align-content: center;
+      justify-items: center;
+      gap: .52rem;
+      border: 1px solid var(--edge);
+      border-radius: 17%;
+      background: linear-gradient(155deg, #fffdf8, var(--wash));
+      color: var(--ink);
+      font-size: clamp(.8rem, 2vw, .95rem);
+      line-height: 1;
+      text-decoration: none;
+      box-shadow: 0 2px 4px #26332809;
+      transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+    }
+    nav svg { display: block; width: clamp(1.3rem, 4vw, 1.65rem); height: auto; }
+    .scholar { --wash: #dfede0; --edge: #c5d6c7; --ink: #356647; }
+    .linkedin { --wash: #dfeaf4; --edge: #c3d5e1; --ink: #285f86; }
+    .github { --wash: #ebe4f3; --edge: #d5cbdf; --ink: #58456b; }
+    .email { --wash: #f6e6d9; --edge: #e4cec0; --ink: #86492f; }
+    @media (hover: hover) {
+      nav a:hover { transform: translateY(-2px); border-color: var(--ink); box-shadow: 0 4px 9px #26332810; }
+    }
+    nav a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) {
+      nav a { transition: none; }
+      nav a:hover { transform: none; }
+    }
   </style>
 </head>
 <body>
@@ -57,7 +71,7 @@
         Scholar
       </a>
       <a class="linkedin" href="https://www.linkedin.com/in/th%C3%A9o-uscidda-926335174/">
-        <span class="monogram" aria-hidden="true">in</span>
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M4 3a2.15 2.15 0 1 0 0 4.3A2.15 2.15 0 0 0 4 3ZM2.2 9h3.6v12H2.2zM8.4 9h3.5v1.7c.8-1.3 2.1-2 3.9-2 3.4 0 4.8 2.1 4.8 5.5V21h-3.7v-6.3c0-1.9-.6-2.9-2.2-2.9-1.7 0-2.6 1.1-2.6 3.2v6H8.4z"/></svg>
         LinkedIn
       </a>
       <a class="github" href="https://github.com/theouscidda6">
