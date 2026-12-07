@@ -5,60 +5,70 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Théo Uscidda</title>
   <style>
-    body { margin: 0; background: #f8f8f3; color: #23332d; }
+    :root {
+      color-scheme: light;
+      font-family: Georgia, serif;
+      color: #24352e;
+      background: #faf9f5;
+    }
+    body { margin: 0; }
     main {
+      width: min(26rem, calc(100% - 2.5rem));
       min-height: 100svh;
+      margin-inline: auto;
       display: grid;
       align-content: center;
-      justify-content: center;
-      padding-inline: 1.5rem;
       text-align: center;
-      font-family: Georgia, serif;
     }
     h1 {
       margin: 0;
-      padding-bottom: 1rem;
-      border-bottom: 1px solid #aeb8af;
-      font-size: clamp(2.6rem, 8vw, 5rem);
+      padding-bottom: clamp(1rem, 3vw, 1.5rem);
+      border-bottom: 1px solid #c6cbc1;
+      font-size: clamp(2.7rem, 12vw, 4.65rem);
       font-weight: 400;
-      letter-spacing: -.035em;
+      letter-spacing: -.045em;
       line-height: 1.08;
     }
     nav {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: clamp(.45rem, 2vw, .85rem);
-      margin-top: 1.45rem;
+      gap: clamp(.25rem, 2vw, 1rem);
+      margin-top: clamp(.85rem, 2.5vw, 1.2rem);
     }
     nav a {
-      box-sizing: border-box;
       aspect-ratio: 1;
       display: grid;
       align-content: center;
       justify-items: center;
-      gap: .52rem;
-      border: 1px solid var(--edge);
-      border-radius: 17%;
-      background: linear-gradient(155deg, #fffdf8, var(--wash));
-      color: var(--ink);
-      font-size: clamp(.8rem, 2vw, .95rem);
-      line-height: 1;
+      gap: .55rem;
+      border-radius: .85rem;
+      color: inherit;
+      font-size: clamp(.85rem, 2.3vw, 1rem);
+      line-height: 1.1;
       text-decoration: none;
-      box-shadow: 0 2px 4px #26332809;
-      transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
     }
-    nav svg { display: block; width: clamp(1.3rem, 4vw, 1.65rem); height: auto; }
-    .scholar { --wash: #dfede0; --edge: #c5d6c7; --ink: #356647; }
-    .linkedin { --wash: #dfeaf4; --edge: #c3d5e1; --ink: #285f86; }
-    .github { --wash: #ebe4f3; --edge: #d5cbdf; --ink: #58456b; }
-    .email { --wash: #f6e6d9; --edge: #e4cec0; --ink: #86492f; }
+    .icon {
+      width: clamp(2.45rem, 7vw, 3rem);
+      aspect-ratio: 1;
+      display: grid;
+      place-items: center;
+      border-radius: 28%;
+      background: var(--wash);
+      color: var(--ink);
+      transition: background-color .18s ease, color .18s ease, transform .18s ease;
+    }
+    nav svg { display: block; width: 49%; height: auto; }
+    .scholar { --wash: #e1ece1; --ink: #38664c; }
+    .linkedin { --wash: #e1ebf3; --ink: #305f83; }
+    .github { --wash: #ece6f0; --ink: #604d6c; }
+    .email { --wash: #f4e4d9; --ink: #8b5036; }
+    nav a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
     @media (hover: hover) {
-      nav a:hover { transform: translateY(-2px); border-color: var(--ink); box-shadow: 0 4px 9px #26332810; }
+      nav a:hover .icon { background: var(--ink); color: white; transform: translateY(-2px); }
     }
-    nav a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
     @media (prefers-reduced-motion: reduce) {
-      nav a { transition: none; }
-      nav a:hover { transform: none; }
+      .icon { transition: none; }
+      nav a:hover .icon { transform: none; }
     }
   </style>
 </head>
@@ -67,19 +77,19 @@
     <h1>Théo Uscidda</h1>
     <nav aria-label="Profiles and contact">
       <a class="scholar" href="https://scholar.google.com/citations?user=xnQZonMAAAAJ" aria-label="Google Scholar">
-        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v7"/></svg>
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v7"/></svg></span>
         Scholar
       </a>
       <a class="linkedin" href="https://www.linkedin.com/in/th%C3%A9o-uscidda-926335174/">
-        <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M4 3a2.15 2.15 0 1 0 0 4.3A2.15 2.15 0 0 0 4 3ZM2.2 9h3.6v12H2.2zM8.4 9h3.5v1.7c.8-1.3 2.1-2 3.9-2 3.4 0 4.8 2.1 4.8 5.5V21h-3.7v-6.3c0-1.9-.6-2.9-2.2-2.9-1.7 0-2.6 1.1-2.6 3.2v6H8.4z"/></svg>
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3a2.15 2.15 0 1 0 0 4.3A2.15 2.15 0 0 0 4 3ZM2.2 9h3.6v12H2.2zM8.4 9h3.5v1.7c.8-1.3 2.1-2 3.9-2 3.4 0 4.8 2.1 4.8 5.5V21h-3.7v-6.3c0-1.9-.6-2.9-2.2-2.9-1.7 0-2.6 1.1-2.6 3.2v6H8.4z"/></svg></span>
         LinkedIn
       </a>
       <a class="github" href="https://github.com/theouscidda6">
-        <svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.7 7.7 0 0 1 8 3.86c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.7 7.7 0 0 1 8 3.86c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></span>
         GitHub
       </a>
       <a class="email" href="mailto:theo.uscidda@gmail.com">
-        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3.5 6.5 8.5 7 8.5-7"/></svg>
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3.5 6.5 8.5 7 8.5-7"/></svg></span>
         Email
       </a>
     </nav>
