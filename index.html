@@ -69,12 +69,15 @@
       aspect-ratio: 1;
       display: grid;
       place-items: center;
-      border-radius: 28%;
+      border-radius: 25%;
       background: var(--wash);
       color: var(--ink);
-      transition: background-color .18s ease, color .18s ease, transform .18s ease;
+      box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 19%, transparent);
+      transition: background-color .18s ease, box-shadow .18s ease;
     }
-    nav svg { display: block; width: 49%; height: auto; }
+    nav svg { display: block; width: 55%; height: auto; stroke-linecap: round; }
+    .linkedin svg { width: 51%; }
+    .github svg { width: 45%; }
     .scholar { --wash: #e1ece1; --ink: #38664c; }
     .linkedin { --wash: #e1ebf3; --ink: #305f83; }
     .github { --wash: #ece6f0; --ink: #604d6c; }
@@ -87,11 +90,13 @@
       .icon { width: 2rem; }
     }
     @media (hover: hover) {
-      nav a:hover .icon { background: var(--ink); color: white; transform: translateY(-2px); }
+      nav a:hover .icon {
+        background-color: color-mix(in srgb, var(--wash) 90%, var(--ink));
+        box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 46%, transparent);
+      }
     }
     @media (prefers-reduced-motion: reduce) {
       .icon { transition: none; }
-      nav a:hover .icon { transform: none; }
     }
   </style>
 </head>
