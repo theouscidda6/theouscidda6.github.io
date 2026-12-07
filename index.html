@@ -20,6 +20,24 @@
       align-content: center;
       text-align: center;
     }
+    .portrait {
+      position: relative;
+      overflow: hidden;
+      width: clamp(10rem, 47vw, 14rem);
+      aspect-ratio: 11 / 10;
+      justify-self: center;
+      margin-bottom: clamp(1.2rem, 3vw, 1.6rem);
+      border-radius: 1rem;
+    }
+    .portrait img {
+      display: block;
+      position: absolute;
+      width: 125%;
+      height: auto;
+      left: -2.5%;
+      top: -7%;
+      filter: saturate(.88);
+    }
     h1 {
       margin: 0;
       padding-bottom: clamp(1rem, 3vw, 1.5rem);
@@ -74,6 +92,9 @@
 </head>
 <body>
   <main>
+    <div class="portrait">
+      <img src="assets/img/theo-portrait.jpg" width="842" height="932" alt="Portrait of Théo Uscidda">
+    </div>
     <h1>Théo Uscidda</h1>
     <nav aria-label="Profiles and contact">
       <a class="scholar" href="https://scholar.google.com/citations?user=xnQZonMAAAAJ" aria-label="Google Scholar">
