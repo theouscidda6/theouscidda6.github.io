@@ -23,7 +23,7 @@
     .portrait {
       position: relative;
       overflow: hidden;
-      width: clamp(7rem, 18vw + 2.2rem, 8.2rem);
+      width: clamp(7.5rem, 18vw + 2.7rem, 8.7rem);
       aspect-ratio: 11 / 10;
       justify-self: center;
       border-radius: .65rem;
@@ -59,10 +59,12 @@
       justify-items: center;
       gap: .4rem;
       border-radius: .85rem;
-      color: inherit;
-      font-size: clamp(.85rem, 2.3vw, 1rem);
+      color: #505e56;
+      font-size: clamp(.85rem, 2.3vw, .925rem);
       line-height: 1.1;
       text-decoration: none;
+      text-underline-offset: .18em;
+      text-decoration-thickness: 1px;
     }
     .icon {
       width: clamp(2.45rem, 7vw, 3rem);
@@ -83,13 +85,18 @@
     .github { --wash: #ece6f0; --ink: #604d6c; }
     .cv { --wash: #f2ecd8; --ink: #755d28; }
     .email { --wash: #f4e4d9; --ink: #8b5036; }
-    nav a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+    nav a:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 2px;
+      text-decoration-line: underline;
+    }
     @media (max-width: 25rem) {
       nav { gap: .25rem; }
       nav a { gap: .25rem; }
       .icon { width: 2rem; }
     }
     @media (hover: hover) {
+      nav a:hover { text-decoration-line: underline; }
       nav a:hover .icon {
         background-color: color-mix(in srgb, var(--wash) 90%, var(--ink));
         box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 46%, transparent);
