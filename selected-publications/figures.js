@@ -26,3 +26,10 @@ viewer.addEventListener("click", event => {
   if (event.clientX < bounds.left || event.clientX > bounds.right ||
       event.clientY < bounds.top || event.clientY > bounds.bottom) viewer.close();
 });
+
+const homeLink = document.querySelector("a.home");
+homeLink.addEventListener("click", event => {
+  if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  window.location.assign(homeLink.href);
+});
