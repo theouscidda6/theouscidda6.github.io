@@ -1,7 +1,6 @@
 const viewer = document.querySelector("dialog");
 const plate = viewer.querySelector(".plate");
 const heading = viewer.querySelector("h2");
-const caption = viewer.querySelector(".caption");
 
 document.querySelectorAll(".figure").forEach(link => {
   link.addEventListener("click", event => {
@@ -17,7 +16,6 @@ document.querySelectorAll(".figure").forEach(link => {
     plate.replaceChildren(enlarged);
     enlarged.src = link.href;
     heading.textContent = link.closest("article").querySelector("h2").textContent;
-    caption.textContent = link.dataset.caption;
     viewer.showModal();
   });
 });
