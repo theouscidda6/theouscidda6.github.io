@@ -23,7 +23,7 @@
     .portrait {
       position: relative;
       overflow: hidden;
-      width: clamp(7.5rem, 18vw + 2.7rem, 8.7rem);
+      width: clamp(8.5rem, 20vw + 3rem, 10rem);
       aspect-ratio: 11 / 10;
       justify-self: center;
       border-radius: .65rem;
@@ -48,34 +48,34 @@
     }
     nav {
       display: grid;
-      grid-template-columns: 1fr 1.35fr repeat(4, 1fr);
-      gap: clamp(.25rem, 2vw, .65rem);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: .5rem .65rem;
       margin-top: clamp(.85rem, 2.5vw, 1.2rem);
     }
     nav a {
-      min-height: 4.75rem;
-      display: grid;
-      align-content: center;
-      justify-items: center;
-      gap: .4rem;
-      border-radius: .85rem;
-      color: #505e56;
-      font-size: clamp(.85rem, 2.3vw, .925rem);
-      line-height: 1.1;
+      display: flex;
+      align-items: center;
+      gap: clamp(.45rem, 2vw, .75rem);
+      min-height: 3rem;
+      padding-inline: clamp(.45rem, 2vw, .8rem);
+      border: 1px solid #dbded5;
+      border-radius: .65rem;
+      background: #fdfcf9;
+      color: #34463d;
+      font-size: 1rem;
+      line-height: 1.2;
       text-decoration: none;
-      text-underline-offset: .18em;
-      text-decoration-thickness: 1px;
+      transition: background-color .16s ease, border-color .16s ease;
     }
     .icon {
-      width: clamp(2.45rem, 7vw, 3rem);
+      width: 1.85rem;
       aspect-ratio: 1;
+      flex: none;
       display: grid;
       place-items: center;
-      border-radius: 25%;
+      border-radius: .45rem;
       background: var(--wash);
       color: var(--ink);
-      box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 19%, transparent);
-      transition: background-color .18s ease, box-shadow .18s ease;
     }
     nav svg { display: block; width: 55%; height: auto; stroke-linecap: round; }
     .linkedin svg { width: 51%; }
@@ -89,22 +89,15 @@
     nav a:focus-visible {
       outline: 2px solid var(--ink);
       outline-offset: 2px;
-      text-decoration-line: underline;
-    }
-    @media (max-width: 25rem) {
-      nav { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem .25rem; }
-      nav a { gap: .25rem; }
-      .icon { width: 2rem; }
     }
     @media (hover: hover) {
-      nav a:hover { text-decoration-line: underline; }
-      nav a:hover .icon {
-        background-color: color-mix(in srgb, var(--wash) 90%, var(--ink));
-        box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 46%, transparent);
+      nav a:hover {
+        background-color: color-mix(in srgb, var(--wash) 48%, #fdfcf9);
+        border-color: color-mix(in srgb, var(--ink) 42%, #dbded5);
       }
     }
     @media (prefers-reduced-motion: reduce) {
-      .icon { transition: none; }
+      nav a { transition: none; }
     }
   </style>
 </head>
