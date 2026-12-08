@@ -49,7 +49,7 @@
     nav {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: .6rem .7rem;
+      gap: .65rem .8rem;
       margin-top: clamp(.85rem, 2.5vw, 1.2rem);
     }
     nav a {
@@ -58,10 +58,10 @@
       gap: clamp(.35rem, 2vw, .8rem);
       min-height: 3.4rem;
       padding-inline: clamp(.4rem, 2vw, .8rem);
-      border: 1px solid #dbded5;
-      border-radius: .75rem;
-      background: #fdfcf9;
-      color: #34463d;
+      border: 1px solid color-mix(in srgb, var(--ink) 21%, #faf9f5);
+      border-radius: .85rem;
+      background-color: color-mix(in srgb, var(--wash) 50%, #fffefa);
+      color: color-mix(in srgb, var(--ink) 36%, #26372e);
       font-size: clamp(1.0625rem, 4.6vw, 1.1875rem);
       line-height: 1.2;
       text-decoration: none;
@@ -73,9 +73,9 @@
       flex: none;
       display: grid;
       place-items: center;
-      border-radius: .55rem;
-      background: var(--wash);
-      color: var(--ink);
+      border-radius: 50%;
+      background: var(--ink);
+      color: #fffefa;
     }
     nav svg { display: block; width: 61%; height: auto; stroke-linecap: round; }
     .linkedin svg { width: 56%; }
@@ -96,8 +96,8 @@
     }
     @media (hover: hover) {
       nav a:hover {
-        background-color: color-mix(in srgb, var(--wash) 48%, #fdfcf9);
-        border-color: color-mix(in srgb, var(--ink) 42%, #dbded5);
+        background-color: color-mix(in srgb, var(--wash) 90%, #fffefa);
+        border-color: color-mix(in srgb, var(--ink) 62%, #faf9f5);
       }
     }
     @media (prefers-reduced-motion: reduce) {
