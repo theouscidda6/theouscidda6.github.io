@@ -49,37 +49,37 @@
     nav {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: .5rem .65rem;
+      gap: .6rem .7rem;
       margin-top: clamp(.85rem, 2.5vw, 1.2rem);
     }
     nav a {
       display: flex;
       align-items: center;
-      gap: clamp(.45rem, 2vw, .75rem);
-      min-height: 3rem;
-      padding-inline: clamp(.45rem, 2vw, .8rem);
+      gap: clamp(.35rem, 2vw, .8rem);
+      min-height: 3.4rem;
+      padding-inline: clamp(.4rem, 2vw, .8rem);
       border: 1px solid #dbded5;
-      border-radius: .65rem;
+      border-radius: .75rem;
       background: #fdfcf9;
       color: #34463d;
-      font-size: 1rem;
+      font-size: clamp(1.0625rem, 4.6vw, 1.1875rem);
       line-height: 1.2;
       text-decoration: none;
       transition: background-color .16s ease, border-color .16s ease;
     }
     .icon {
-      width: 1.85rem;
+      width: clamp(2rem, 9vw, 2.375rem);
       aspect-ratio: 1;
       flex: none;
       display: grid;
       place-items: center;
-      border-radius: .45rem;
+      border-radius: .55rem;
       background: var(--wash);
       color: var(--ink);
     }
-    nav svg { display: block; width: 55%; height: auto; stroke-linecap: round; }
-    .linkedin svg { width: 51%; }
-    .github svg { width: 45%; }
+    nav svg { display: block; width: 61%; height: auto; stroke-linecap: round; }
+    .linkedin svg { width: 56%; }
+    .github svg { width: 53%; }
     .scholar { --wash: #e1ece1; --ink: #38664c; }
     .publications { --wash: #e4ece9; --ink: #3d6760; }
     .linkedin { --wash: #e1ebf3; --ink: #305f83; }
@@ -89,6 +89,10 @@
     nav a:focus-visible {
       outline: 2px solid var(--ink);
       outline-offset: 2px;
+    }
+    @media (max-width: 22rem) {
+      nav { column-gap: .45rem; margin-inline: -.5rem; }
+      nav a { gap: .3rem; padding-inline: .3rem; }
     }
     @media (hover: hover) {
       nav a:hover {
