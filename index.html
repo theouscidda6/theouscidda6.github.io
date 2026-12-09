@@ -14,7 +14,9 @@
     body { margin: 0; }
     main {
       width: min(26rem, calc(100% - 2.5rem));
+      box-sizing: border-box;
       min-height: 100svh;
+      padding-block: 1.5rem;
       margin-inline: auto;
       display: grid;
       align-content: center;
@@ -46,6 +48,22 @@
       letter-spacing: -.045em;
       line-height: 1.08;
     }
+    .bio {
+      margin-top: 1.1rem;
+      text-align: left;
+      font-size: 1.0625rem;
+      line-height: 1.5;
+      color: #34463d;
+    }
+    .bio p { margin: 0; }
+    .bio p + p { margin-top: .55rem; }
+    .bio a {
+      white-space: nowrap;
+      color: #385e4b;
+      text-decoration-thickness: 1px;
+      text-underline-offset: .16em;
+    }
+    .bio a:hover { text-decoration-thickness: 2px; }
     nav {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -111,6 +129,10 @@
       <img src="assets/img/theo-portrait.jpg" width="842" height="932" alt="Portrait of Théo Uscidda">
     </div>
     <h1>Théo Uscidda</h1>
+    <div class="bio">
+      <p>I obtained my PhD from Institut Polytechnique de Paris, working with <a href="https://marcocuturi.net/" target="_blank" rel="noopener">Marco Cuturi</a> (<a href="https://arxiv.org/abs/2612.12713" target="_blank" rel="noopener">manuscript</a>, <a href="phd-defense/#/1">slides</a>).</p>
+      <p>During my PhD, I was a visiting student at LMU Munich and interned at the Simons Foundation, Amazon, Apple, and Google.</p>
+    </div>
     <nav aria-label="Profiles and contact">
       <a target="_blank" rel="noopener" class="scholar" href="https://scholar.google.com/citations?user=xnQZonMAAAAJ" aria-label="Google Scholar">
         <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v7"/></svg></span>
