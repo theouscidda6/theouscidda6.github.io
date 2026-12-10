@@ -73,7 +73,7 @@
     .bio a:hover { text-decoration-thickness: 2px; }
     nav {
       display: grid;
-      --column-gap: clamp(6px, 1.5vw, 13px);
+      --half-columns: repeat(8, minmax(0, 1fr));
       width: min(100%, 30.5rem);
       justify-self: center;
       grid-template-columns: minmax(0, 1fr);
@@ -95,18 +95,17 @@
       transition: color .18s ease;
     }
     .link-row {
-      display: flex;
-      justify-content: center;
-      gap: var(--column-gap);
+      display: grid;
+      grid-template-columns: var(--half-columns);
+      column-gap: clamp(6px, 1.5vw, 13px);
     }
-    .link-row a {
-      flex: 0 1 calc((100% - 3 * var(--column-gap)) / 4);
-      min-width: max-content;
-    }
-    .link-row :is(.cv, .twitter) { min-width: 44px; }
+    .link-row a { grid-column: span 2; }
+    .link-row:last-child a:first-child { grid-column: 2 / span 2; }
     @media (max-width: 28rem) {
-      .link-row:first-child { justify-content: space-between; }
-      .link-row:first-child a { flex-basis: auto; }
+      /* Each pair defines a top link. Publications needs more room than CV. */
+      nav { --half-columns: 1fr 1fr 1.42fr 1.42fr .64fr .64fr 1fr 1fr; }
+      .link-row { column-gap: 0; }
+      .link-row a { min-width: 0; margin-inline: 1px; }
     }
     @media (max-width: 370px) {
       nav { width: calc(100vw - 24px); }
