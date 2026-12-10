@@ -78,7 +78,7 @@
       justify-self: center;
       grid-template-columns: minmax(0, 1fr);
       margin-top: calc(clamp(.85rem, 2.5vw, 1.2rem) + .5rem);
-      row-gap: 1.1em;
+      row-gap: .85em;
       font-size: clamp(1rem, 4.4vw, 1.25rem);
     }
     nav a {
@@ -140,7 +140,7 @@
       outline-offset: 2px;
     }
     @media (min-width: 48rem) and (max-height: 48rem) {
-      nav { row-gap: .5em; }
+      nav { row-gap: .4em; }
     }
     nav a:is(:focus-visible, :active) { color: var(--label-accent); }
     nav a:is(:focus-visible, :active) .label { border-color: var(--ink); }
