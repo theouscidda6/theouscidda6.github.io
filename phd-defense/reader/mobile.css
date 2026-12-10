@@ -1,0 +1,84 @@
+/* The slides retain their desktop canvas. Only the space around it responds. */
+@media screen and (pointer: coarse) {
+  html, body, #app, #page-root { height: 100dvh; }
+  #page-root { touch-action:pinch-zoom !important; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  #slide-container { touch-action: pinch-zoom; }
+  #page-root:has(.public-reader) {
+    background: #111916;
+    box-sizing: border-box;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+    display: grid;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+    align-items: center;
+    justify-items: center;
+  }
+  #page-root:has(.public-reader) #slide-container {
+    background: transparent !important;
+    overflow: visible;
+    width: 100%;
+    height: min(56.25vw, calc(100% - 68px));
+  }
+  #page-root #slide-container div.absolute:has(> .public-reader) {
+    position: absolute;
+    top: 100%;
+    bottom: auto;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    margin: 0;
+    padding: 8px 0;
+    opacity: 1;
+    z-index: 20; transition:none;
+  }
+  #page-root .public-reader button, #page-root .public-reader .picker { min-width: 44px; min-height: 44px; }
+}
+@media screen and (pointer: coarse) and (orientation: landscape) {
+  #page-root:has(.public-reader) { justify-items: start; }
+  #page-root:has(.public-reader) #slide-container {
+    height: 100%;
+    width: calc(100% - 82px);
+  }
+  #page-root #slide-container div.absolute:has(> .public-reader) {
+    left: 100%; top: 50%; transform: translateY(-50%);
+    width: 82px; padding: 0 4px; box-sizing: border-box;
+  }
+  #page-root .public-reader { flex-direction: column; gap: 2px; padding: 4px; }
+  #page-root .public-reader .picker, #page-root .public-reader .static { width: 60px; padding: 2px; justify-content: center; border: 0; }
+  #page-root .public-reader .step-line { width: auto; flex-direction: column; }
+  #page-root .public-reader .segments { width: 54px; margin-top: 3px; }
+}
+@media screen and (pointer:coarse) and (orientation:landscape) and (max-height:280px) {
+  #page-root .public-reader .expand { display:none; }
+}
+.svg-html-plane {
+  position:absolute; inset:0; pointer-events:none; overflow:visible;
+}
+.svg-html-plane > div {
+  position:absolute; left:0; top:0; transform-origin:0 0; pointer-events:none;
+}
+foreignObject[data-html-plane] > * { opacity:0 !important; }
+
+.public-reader .value, .public-reader .count { white-space: nowrap; }
+
+/* In WebKit a percentage-sized SVG grid item sometimes takes the height of
+   the whole grid. Stretch these figures to the track allocated by the deck. */
+.webkit-reader .thesis-scene :is(
+  .algorithm > svg.scene, .alignments > section > svg, .assay-view > svg.assay-diagram,
+  .benchmark > svg, .cell-flow > svg.spatial-stage, .conditional-stage > svg.conditional-spaces,
+  .example > svg.surface-view, .exhibit > figure > svg, .figure-row > svg.measures,
+  .fused > svg.product-flow, .gw-outer > svg.loop, .gw-results > svg.scores,
+  .intro-diagram > svg.intro-drawing, .lesson > svg.scene, .matrix > figure > svg,
+  .matrix-pair > figure > svg.heatmap, .plan > svg.genot-plan-grid, .planes > figure > svg,
+  .plot > svg, .plot-layer > svg.rna-graph, .population-lesson > svg, .preferred > svg,
+  .relational-pairs > svg.stage, .spectrum > svg.eigen-plot, .support > svg,
+  .support-figure > svg, .surface > svg, .training > svg.architecture,
+  .type-example > svg.type-stage, .vae-opening > svg.vae-scene
+) { height:auto !important; min-height:0; align-self:stretch; }
+
+@media screen and (pointer:coarse) {
+  #page-root:has(.deck-slide-nav) { box-sizing:border-box; padding-bottom:66px; background:black; }
+  #page-root:has(.deck-slide-nav) #slide-container { overflow:visible; }
+  #page-root:has(.deck-slide-nav) #slide-container > .absolute:has(.deck-slide-nav) {
+    top:100%; bottom:auto; left:0; right:0; opacity:1; max-width:100%; overflow-x:auto;
+  }
+}
