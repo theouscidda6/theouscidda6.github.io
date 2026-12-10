@@ -112,11 +112,20 @@
     }
     nav .label {
       box-sizing: border-box;
+      position: relative;
       min-width: 1.4em;
-      padding: 0 .22em .4em;
-      border-bottom: 1px solid transparent;
-      transition: border-color .18s ease;
+      padding: 0 .22em calc(.4em + 1px);
       text-align: center;
+    }
+    nav .label::after {
+      content: "";
+      position: absolute;
+      inset-inline: .22em;
+      bottom: .58em;
+      height: 1px;
+      background: var(--ink);
+      opacity: 0;
+      transition: opacity .18s ease;
     }
     .scholar, .publications, .linkedin { --ink: #6387a9; --wash: #edf3f8; }
     .cv, .twitter { --ink: #917875; --wash: #f4eeeb; }
@@ -142,21 +151,21 @@
       nav { row-gap: .15em; }
     }
     nav a:is(:focus-visible, :active) { color: var(--label-accent); }
-    nav a:is(:focus-visible, :active) .label { border-color: var(--ink); }
+    nav a:is(:focus-visible, :active) .label::after { opacity: 1; }
     nav a:is(:focus-visible, :active) .icon {
       background-color: var(--ink);
       color: white;
     }
     @media (hover: hover) {
       nav a:hover { color: var(--label-accent); }
-      nav a:hover .label { border-color: var(--ink); }
+      nav a:hover .label::after { opacity: 1; }
       nav a:hover .icon {
         background-color: var(--ink);
         color: white;
       }
     }
     @media (prefers-reduced-motion: reduce) {
-      nav a, nav .label, .icon { transition: none; }
+      nav a, nav .label::after, .icon { transition: none; }
     }
   </style>
 </head>
