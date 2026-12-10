@@ -49,6 +49,7 @@
       line-height: 1.08;
     }
     .bio {
+      padding-inline: clamp(.375rem, 1.6vw, .625rem);
       margin-top: 1.1rem;
       text-align: left;
       font-size: 1.125rem;
@@ -78,9 +79,9 @@
       background-color: #fffcf6;
       display: flex;
       align-items: center;
-      gap: .65rem;
+      gap: .5rem;
       min-height: 3.4rem;
-      padding-inline: .8rem;
+      padding-inline: .625rem;
       color: #2c3932;
       font-size: 1.25rem;
       line-height: 1.2;
@@ -91,15 +92,17 @@
     .cv, .linkedin { --ink: #917875; --wash: #f4eeeb; }
     .github, .email { --ink: #a15b39; --wash: #f9ece2; }
     .icon {
-      width: 1.4rem;
-      height: 1.4rem;
+      width: 1.95rem;
+      height: 1.95rem;
+      border-radius: .5rem;
+      background-color: color-mix(in srgb, var(--ink) 10%, var(--wash));
       flex: none;
       display: grid;
       place-items: center;
       color: var(--ink);
     }
-    nav svg { display: block; width: 100%; height: auto; stroke-linecap: round; }
-    .linkedin svg, .github svg { width: 91%; }
+    nav svg { display: block; width: 68%; height: auto; stroke-linecap: round; }
+    .linkedin svg, .github svg { width: 62%; }
     nav a:focus-visible {
       outline: 2px solid var(--ink);
       outline-offset: 2px;
