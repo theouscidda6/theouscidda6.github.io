@@ -70,33 +70,22 @@
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       margin-top: calc(clamp(.85rem, 2.5vw, 1.2rem) + .5rem);
-      overflow: hidden;
-      border: 1px solid #ddd5ca;
-      border-radius: .95rem;
-      background: #fffcf6;
-      box-shadow: 0 2px 5px #492c2708;
+      gap: .55rem .65rem;
     }
     nav a {
-      position: relative;
+      border: 1px solid #ddd5ca;
+      border-radius: .8rem;
+      background-color: #fffcf6;
       display: flex;
       align-items: center;
       gap: .65rem;
       min-height: 3.4rem;
-      padding-inline: 1rem;
+      padding-inline: .8rem;
       color: #2c3932;
       font-size: 1.25rem;
       line-height: 1.2;
       text-decoration: none;
-      transition: background-color .18s ease;
-    }
-    nav a:nth-child(-n+3) { border-bottom: 1px solid #e8e1d7; }
-    nav a:not(:nth-child(3n))::after {
-      content: "";
-      position: absolute;
-      right: 0;
-      height: 1.25rem;
-      width: 1px;
-      background: #e2dbd2;
+      transition: background-color .18s ease, border-color .18s ease, box-shadow .18s ease;
     }
     .scholar, .publications { --ink: #6387a9; --wash: #edf3f8; }
     .cv, .linkedin { --ink: #917875; --wash: #f4eeeb; }
@@ -113,7 +102,7 @@
     .linkedin svg, .github svg { width: 91%; }
     nav a:focus-visible {
       outline: 2px solid var(--ink);
-      outline-offset: -4px;
+      outline-offset: 2px;
       background-color: var(--wash);
     }
     @media (max-width: 36rem) {
@@ -124,11 +113,16 @@
         padding: .55rem .15rem;
         font-size: clamp(1rem, 4.4vw, 1.1875rem);
       }
-      nav a:not(:nth-child(3n))::after { top: 50%; transform: translateY(-50%); }
+      nav { gap: .45rem; }
     }
     @media (hover: hover) {
-      nav a:hover { background-color: var(--wash); }
+      nav a:hover {
+        background-color: var(--wash);
+        border-color: color-mix(in srgb, var(--ink) 58%, #fffcf6);
+        box-shadow: 0 2px 8px color-mix(in srgb, var(--ink) 12%, transparent);
+      }
     }
+    nav a:active { background-color: var(--wash); }
     @media (prefers-reduced-motion: reduce) {
       nav a { transition: none; }
     }
