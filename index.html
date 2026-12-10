@@ -75,34 +75,32 @@
       justify-self: center;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       margin-top: calc(clamp(.85rem, 2.5vw, 1.2rem) + .5rem);
-      gap: 9px 24px;
+      gap: 1.1em .65em;
+      font-size: clamp(1rem, 4.4vw, 1.25rem);
     }
     nav a {
       box-sizing: border-box;
       display: flex;
       align-items: center;
-      gap: 10px;
-      min-height: 3.4rem;
-      padding-inline: 0;
+      flex-direction: column;
+      gap: .5em;
+      padding: 0 .4em .55em;
+      border-bottom: var(--divider);
       color: #2c3932;
-      font-size: 1.25rem;
       line-height: 1.2;
       text-decoration: none;
       --label-accent: color-mix(in srgb, var(--ink) 78%, #191b20);
       transition: color .18s ease;
     }
     nav .label {
-      flex: 1;
       text-align: center;
-      padding-block: .35rem;
-      border-bottom: var(--divider);
     }
     .scholar, .publications { --ink: #6387a9; --wash: #edf3f8; }
     .cv, .linkedin { --ink: #917875; --wash: #f4eeeb; }
     .github, .email { --ink: #a15b39; --wash: #f9ece2; }
     .icon {
-      width: 1.95rem;
-      height: 1.95rem;
+      width: 1.75em;
+      height: 1.75em;
       border-radius: 50%;
       background-color: var(--wash);
       transition: background-color .18s ease, color .18s ease;
@@ -117,18 +115,9 @@
       outline: 2px solid var(--ink);
       outline-offset: 2px;
     }
-    @media (max-width: 36rem) {
-      nav { column-gap: clamp(6px, 3vw, 18px); }
-      nav .label { align-self: stretch; flex: none; }
-      nav a {
-        flex-direction: column;
-        justify-content: center;
-        padding-block: .55rem;
-        font-size: clamp(1rem, 4.4vw, 1.1875rem);
-      }
-    }
     @media (max-width: 370px) {
-      nav a { font-size: 16px; }
+      nav { column-gap: 6px; font-size: 1rem; }
+      nav a { padding-inline: .12em; }
     }
     nav a:is(:focus-visible, :active) { color: var(--label-accent); }
     nav a:is(:focus-visible, :active) .icon {
