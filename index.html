@@ -57,7 +57,8 @@
     }
     .bio p { margin: 0; }
     .bio p + p { margin-top: .55rem; }
-    .bio .institution { font-weight: 700; }
+    /* Georgia has no medium face. Add a little weight to its regular outlines. */
+    .bio .institution { -webkit-text-stroke: .04em currentColor; }
     .bio a {
       white-space: nowrap;
       color: inherit;
