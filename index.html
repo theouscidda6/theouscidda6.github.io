@@ -74,7 +74,7 @@
       gap: .55rem .65rem;
     }
     nav a {
-      border: 1px solid #ddd5ca;
+      border: 1px solid #e2ded5;
       border-radius: .8rem;
       background-color: #fffcf6;
       display: flex;
@@ -86,7 +86,6 @@
       font-size: 1.25rem;
       line-height: 1.2;
       text-decoration: none;
-      transition: background-color .18s ease, border-color .18s ease, box-shadow .18s ease;
     }
     .scholar, .publications { --ink: #6387a9; --wash: #edf3f8; }
     .cv, .linkedin { --ink: #917875; --wash: #f4eeeb; }
@@ -94,8 +93,10 @@
     .icon {
       width: 1.95rem;
       height: 1.95rem;
-      border-radius: .5rem;
-      background-color: color-mix(in srgb, var(--ink) 10%, var(--wash));
+      border-radius: .58rem;
+      background-color: var(--wash);
+      box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 12%, transparent);
+      transition: background-color .18s ease, color .18s ease;
       flex: none;
       display: grid;
       place-items: center;
@@ -106,7 +107,6 @@
     nav a:focus-visible {
       outline: 2px solid var(--ink);
       outline-offset: 2px;
-      background-color: var(--wash);
     }
     @media (max-width: 36rem) {
       nav a {
@@ -118,16 +118,18 @@
       }
       nav { gap: .45rem; }
     }
+    nav a:is(:focus-visible, :active) .icon {
+      background-color: var(--ink);
+      color: white;
+    }
     @media (hover: hover) {
-      nav a:hover {
-        background-color: var(--wash);
-        border-color: color-mix(in srgb, var(--ink) 58%, #fffcf6);
-        box-shadow: 0 2px 8px color-mix(in srgb, var(--ink) 12%, transparent);
+      nav a:hover .icon {
+        background-color: var(--ink);
+        color: white;
       }
     }
-    nav a:active { background-color: var(--wash); }
     @media (prefers-reduced-motion: reduce) {
-      nav a { transition: none; }
+      .icon { transition: none; }
     }
   </style>
 </head>
