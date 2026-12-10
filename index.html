@@ -13,7 +13,7 @@
     }
     body { margin: 0; }
     main {
-      width: min(26rem, calc(100% - 2.5rem));
+      width: min(34rem, calc(100% - 2.5rem));
       box-sizing: border-box;
       min-height: 100svh;
       padding-block: 1.5rem;
@@ -57,11 +57,9 @@
     }
     .bio p { margin: 0; }
     .bio p + p { margin-top: .55rem; }
-    .bio .academic { color: #176760; }
-    .bio .internship { color: #8a571b; }
     .bio a {
       white-space: nowrap;
-      color: #385e4b;
+      color: inherit;
       text-decoration-thickness: 1px;
       text-underline-offset: .16em;
     }
@@ -110,6 +108,9 @@
       outline: 2px solid var(--ink);
       outline-offset: 2px;
     }
+    @media (min-width: 28.5rem) {
+      nav { width: 26rem; justify-self: center; }
+    }
     @media (max-width: 22rem) {
       nav { column-gap: .45rem; margin-inline: -.5rem; }
       nav a { gap: .3rem; padding-inline: .3rem; }
@@ -132,8 +133,8 @@
     </div>
     <h1>Théo Uscidda</h1>
     <div class="bio">
-      <p>I obtained my PhD from <span class="academic">Institut Polytechnique de Paris</span>, working with <a href="https://scholar.google.com/citations?user=Xs7cKMwAAAAJ" target="_blank" rel="noopener">Marco Cuturi</a> (<a href="https://arxiv.org/abs/2612.12713" target="_blank" rel="noopener">manuscript</a>, <a href="phd-defense/#/1">slides</a>).</p>
-      <p>During my PhD, I was a visiting student at <span class="academic">Helmholtz AI</span> in Munich. In New York, I interned at the <span class="internship">Simons Foundation</span> (<a href="https://math.nyu.edu/~shelley/" target="_blank" rel="noopener">Michael Shelley</a>’s team), <span class="internship">Amazon</span> (<a href="https://web.cs.ucla.edu/~soatto/" target="_blank" rel="noopener">Stefano Soatto</a>’s team), and <span class="internship">Apple</span> (<a href="https://www.hcii.cmu.edu/people/jeffrey-bigham" target="_blank" rel="noopener">Jeff Bigham</a>’s team). I also interned at <span class="internship">Google</span> in Zurich (with <a href="https://research.google/people/federicotombari/" target="_blank" rel="noopener">Federico Tombari</a> and <a href="https://profiles.stanford.edu/leonidas-guibas" target="_blank" rel="noopener">Leonidas Guibas</a>).</p>
+      <p>I obtained my PhD from Institut Polytechnique de Paris, working with <a href="https://scholar.google.com/citations?user=Xs7cKMwAAAAJ" target="_blank" rel="noopener">Marco Cuturi</a> (<a href="https://arxiv.org/abs/2612.12713" target="_blank" rel="noopener">manuscript</a>, <a href="phd-defense/#/1">slides</a>).</p>
+      <p>During my PhD, I was a visiting student at Helmholtz AI in Munich. In New York, I interned at the Simons Foundation (<a href="https://math.nyu.edu/~shelley/" target="_blank" rel="noopener">Michael Shelley</a>’s team), Amazon (<a href="https://web.cs.ucla.edu/~soatto/" target="_blank" rel="noopener">Stefano Soatto</a>’s team), and Apple (<a href="https://www.hcii.cmu.edu/people/jeffrey-bigham" target="_blank" rel="noopener">Jeff Bigham</a>’s team). I also interned at Google in Zurich (<a href="https://research.google/people/federicotombari/" target="_blank" rel="noopener">Federico Tombari</a> and <a href="https://profiles.stanford.edu/leonidas-guibas" target="_blank" rel="noopener">Leonidas Guibas</a>’s team).</p>
     </div>
     <nav aria-label="Profiles and contact">
       <a target="_blank" rel="noopener" class="scholar" href="https://scholar.google.com/citations?user=xnQZonMAAAAJ" aria-label="Google Scholar">
