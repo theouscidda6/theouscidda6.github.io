@@ -20,6 +20,7 @@
       padding-block: 1.5rem;
       margin-inline: auto;
       display: grid;
+      grid-template-columns: minmax(0, 1fr);
       align-content: center;
       text-align: center;
     }
@@ -49,12 +50,14 @@
       letter-spacing: -.045em;
       line-height: 1.08;
     }
+    .bio, nav .label {
+      font-size: 1.125rem;
+      line-height: 1.5;
+    }
     .bio {
       padding-inline: clamp(.375rem, 1.6vw, .625rem);
       margin-top: 1.1rem;
       text-align: left;
-      font-size: 1.125rem;
-      line-height: 1.5;
       color: #34463d;
     }
     .bio p { margin: 0; }
@@ -116,7 +119,7 @@
       outline-offset: 2px;
     }
     @media (max-width: 370px) {
-      nav { column-gap: 6px; font-size: 1rem; }
+      nav { max-width: calc(100vw - 12px); column-gap: 6px; font-size: 1rem; }
       nav a { padding-inline: .12em; }
     }
     nav a:is(:focus-visible, :active) { color: var(--label-accent); }
