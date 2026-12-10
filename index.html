@@ -51,7 +51,7 @@
     .bio {
       margin-top: 1.1rem;
       text-align: left;
-      font-size: 1.0625rem;
+      font-size: 1.125rem;
       line-height: 1.5;
       color: #34463d;
     }
@@ -75,31 +75,31 @@
     nav a {
       display: flex;
       align-items: center;
-      gap: .5rem;
+      gap: .65rem;
       min-height: 3.4rem;
-      padding-inline: .6rem;
-      border: 1px solid color-mix(in srgb, var(--ink) 21%, #faf9f5);
-      border-radius: .85rem;
-      background-color: color-mix(in srgb, var(--wash) 50%, #fffefa);
-      color: color-mix(in srgb, var(--ink) 36%, #26372e);
-      font-size: clamp(1.0625rem, 4.6vw, 1.1875rem);
+      padding-inline: .75rem;
+      border: 1px solid color-mix(in srgb, var(--ink) 20%, #fffefa);
+      border-radius: .7rem;
+      background-color: #fffefa;
+      color: #2c3932;
+      font-size: 1.25rem;
       line-height: 1.2;
       text-decoration: none;
-      transition: background-color .16s ease, border-color .16s ease;
+      transition: background-color .18s ease, border-color .18s ease;
     }
     .icon {
-      width: clamp(2rem, 9vw, 2.375rem);
+      width: 2.1rem;
       aspect-ratio: 1;
       flex: none;
       display: grid;
       place-items: center;
-      border-radius: 50%;
-      background: var(--ink);
-      color: #fffefa;
+      border-radius: .55rem;
+      background-color: var(--wash);
+      color: var(--ink);
     }
-    nav svg { display: block; width: 61%; height: auto; stroke-linecap: round; }
-    .linkedin svg { width: 56%; }
-    .github svg { width: 53%; }
+    nav svg { display: block; width: 62%; height: auto; stroke-linecap: round; }
+    .linkedin svg { width: 55%; }
+    .github svg { width: 56%; }
     .scholar { --wash: #e2eadf; --ink: #48664a; }
     .cv { --wash: #e6eaf0; --ink: #53657b; }
     .github { --wash: #eee5e8; --ink: #735461; }
@@ -117,12 +117,12 @@
         justify-content: center;
         gap: .3rem;
         padding: .55rem .15rem;
-        font-size: clamp(.95rem, 4.2vw, 1.125rem);
+        font-size: clamp(1rem, 4.4vw, 1.1875rem);
       }
     }
     @media (hover: hover) {
       nav a:hover {
-        background-color: color-mix(in srgb, var(--wash) 90%, #fffefa);
+        background-color: color-mix(in srgb, var(--wash) 50%, #fffefa);
         border-color: color-mix(in srgb, var(--ink) 62%, #faf9f5);
       }
     }
