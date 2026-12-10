@@ -56,7 +56,7 @@
 .svg-html-plane > div {
   position:absolute; left:0; top:0; transform-origin:0 0; pointer-events:none;
 }
-foreignObject[data-html-plane] > * { opacity:0 !important; }
+.webkit-reader #page-root #slideshow foreignObject > *, foreignObject[data-html-plane] > * { opacity:0 !important; }
 
 .public-reader .value, .public-reader .count { white-space: nowrap; }
 
@@ -81,4 +81,16 @@ foreignObject[data-html-plane] > * { opacity:0 !important; }
   #page-root:has(.deck-slide-nav) #slide-container > .absolute:has(.deck-slide-nav) {
     top:100%; bottom:auto; left:0; right:0; opacity:1; max-width:100%; overflow-x:auto;
   }
+}
+
+/* A single raster paint of the actual cover holds its place until the
+   identically framed live slide has its font, illustration and dimensions. */
+html[data-opening] body::before {
+  content:""; position:fixed; inset:0; z-index:100; pointer-events:none;
+  background:#111916 url("./opening.webp") center / contain no-repeat content-box;
+  background-clip:border-box;
+  padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+@media(orientation:landscape) {
+  html[data-opening] body::before {padding-right:calc(82px + env(safe-area-inset-right));}
 }

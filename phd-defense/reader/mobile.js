@@ -1,3 +1,25 @@
+if (document.documentElement.hasAttribute('data-opening')) {
+  let waiting=false;
+  const observer=new MutationObserver(ready);
+  const timer=setTimeout(finish,8000);
+  function finish() {
+    observer.disconnect(); clearTimeout(timer);
+    window.removeEventListener('hashchange',ready);
+    delete document.documentElement.dataset.opening;
+  }
+  function ready() {
+    if (!/^#?\/?(?:1(?:\?clicks=0)?)?$/.test(location.hash)) return finish();
+    const cover=document.querySelector('#slide-content .slidev-page-1 .thesis-cover');
+    if (!cover || waiting) return;
+    waiting=true;
+    Promise.allSettled([cover.decode(),document.fonts.ready]).then(() =>
+      requestAnimationFrame(()=>requestAnimationFrame(finish)));
+  }
+  observer.observe(document.body,{childList:true,subtree:true});
+  window.addEventListener('hashchange',ready);
+  ready();
+}
+
 // Keep pinch zoom native and delegate navigation to the same controls as desktop.
 const reader = '.public-reader,.deck-slide-nav';
 const touchScreen = matchMedia('(pointer: coarse)');
@@ -45,20 +67,28 @@ if (/AppleWebKit/.test(navigator.userAgent) && !/(Chrome|Chromium|Android|Edg)\/
   let dirty = true, frame = 0, active;
   function wake() { if (!frame) frame = requestAnimationFrame(update); }
   const observer = new MutationObserver(records => {
-    let changed = false;
+    let changed = false, switching = false;
     for (const r of records) {
       const el = r.target.nodeType === 1 ? r.target : r.target.parentElement;
       if (!el || el.closest('.svg-html-plane') || r.attributeName === 'data-html-plane') continue;
       if (r.type === 'childList' && [...r.addedNodes, ...r.removedNodes].every(n => n.classList?.contains('svg-html-plane'))) continue;
+      const page=el.closest('.slidev-page');
+      if (page && page!==active && !el.matches('.slidev-page')) continue;
       const fo = el.closest('foreignObject');
       if (fo && (fo !== el || r.type === 'childList')) {
         const entry = planes.get(fo);
-        if (entry) entry.refresh = true;
+        if (entry && r.type==='attributes' && el===fo.firstElementChild && entry.box.firstElementChild && !entry.refresh) {
+          const value=el.getAttribute(r.attributeName), copy=entry.box.firstElementChild;
+          if (value===null) copy.removeAttribute(r.attributeName);
+          else copy.setAttribute(r.attributeName,value);
+        } else if (entry) entry.refresh=true;
       }
+      if (el.id==='slideshow' || (el.matches('.slidev-page') && r.attributeName==='style')) switching=true;
       if (r.type === 'childList' || (el.matches('.slidev-page') && r.attributeName === 'style')) dirty = true;
       changed = true;
     }
-    if (changed) wake();
+    if (switching) {cancelAnimationFrame(frame);update()}
+    else if (changed) wake();
   });
   observer.observe(document.body,{subtree:true,attributes:true,childList:true,characterData:true});
   function update() {
@@ -87,7 +117,7 @@ if (/AppleWebKit/.test(navigator.userAgent) && !/(Chrome|Chromium|Android|Edg)\/
     if (!planes.size || !active) return;
     const slide=active.getBoundingClientRect(), scale=slide.width/active.offsetWidth;
     if (!scale) return;
-    const opacity=new Map(),origins=new Map();
+    const opacity=new Map(),origins=new Map(), paint=[];
     function alpha(el) {
       if (el===active || !el) return 1;
       if (!opacity.has(el)) opacity.set(el,Number(getComputedStyle(el).opacity)*alpha(el.parentElement));
@@ -97,23 +127,28 @@ if (/AppleWebKit/.test(navigator.userAgent) && !/(Chrome|Chromium|Android|Edg)\/
       const {box,layer}=item;
       const r=fo.getBoundingClientRect(), w=fo.width.baseVal.value,h=fo.height.baseVal.value;
       const a=r.width && r.height && alpha(fo);
-      box.hidden=!a;
-      if (!a) continue;
-      if (item.refresh) {
-        const style=getComputedStyle(fo);
-        box.replaceChildren(...Array.from(fo.childNodes,n=>n.cloneNode(true)));
-        box.className=fo.getAttribute('class') || '';
-        for (const name of fo.getAttributeNames()) if (name.startsWith('data-v-')) box.setAttribute(name,'');
-        box.style.font=style.font;
-        box.style.color=style.color;
-        box.style.overflow=style.overflow;
-        item.refresh=false;
-      }
+      if (!a) {if(!box.hidden) paint.push(()=>{box.hidden=true});continue;}
+      const style=item.refresh ? getComputedStyle(fo) : null;
+      const font=style?.font, color=style?.color, overflow=style?.overflow;
       if (!origins.has(layer)) origins.set(layer,layer.getBoundingClientRect());
       const origin=origins.get(layer);
-      box.style.width=w+'px'; box.style.height=h+'px'; box.style.opacity=a;
-      box.style.transform='translate('+((r.left-origin.left)/scale)+'px,'+((r.top-origin.top)/scale)+'px) scale('+(r.width/w/scale)+','+(r.height/h/scale)+')';
+      const transform='translate('+((r.left-origin.left)/scale)+'px,'+((r.top-origin.top)/scale)+'px) scale('+(r.width/w/scale)+','+(r.height/h/scale)+')';
+      paint.push(()=>{
+        if(box.hidden) box.hidden=false;
+        if(item.refresh) {
+          box.replaceChildren(...Array.from(fo.childNodes,n=>n.cloneNode(true)));
+          box.className=fo.getAttribute('class') || '';
+          for (const name of fo.getAttributeNames()) if (name.startsWith('data-v-')) box.setAttribute(name,'');
+          box.style.font=font; box.style.color=color; box.style.overflow=overflow;
+          item.refresh=false;
+        }
+        if(item.width!==w){box.style.width=w+'px';item.width=w}
+        if(item.height!==h){box.style.height=h+'px';item.height=h}
+        if(item.alpha!==a){box.style.opacity=a;item.alpha=a}
+        if(item.transform!==transform){box.style.transform=transform;item.transform=transform}
+      });
     }
+    for(const apply of paint) apply();
     // CSS and SVG animations can move labels without a DOM mutation.
     if (active.getAnimations({subtree:true}).some(a=>a.playState==='running')) wake();
   }
