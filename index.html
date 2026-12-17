@@ -140,14 +140,9 @@
       transform: scaleX(.65);
       transition: opacity var(--fade), transform var(--fade);
     }
-    /* Left to right, including the staggered second row. */
-    .scholar      { --ink: #557fa7; --mark: #2e77bf; --wash: #edf3f8; }
-    .linkedin     { --ink: #64769e; --mark: #526eb1; --wash: #eff1f8; }
-    .publications { --ink: #766d91; --mark: #7663a1; --wash: #f2eff6; }
-    .twitter      { --ink: #896582; --mark: #935789; --wash: #f5eef3; }
-    .cv           { --ink: #97606a; --mark: #a75168; --wash: #f8edef; }
-    .email        { --ink: #9f5e51; --mark: #b55448; --wash: #f9ede8; }
-    .github       { --ink: #a15b39; --mark: #c05726; --wash: #f9ece2; }
+    .scholar, .publications, .linkedin { --ink: #6387a9; --wash: #edf3f8; }
+    .cv, .twitter { --ink: #826667; --wash: #f4eeeb; }
+    .github, .email { --ink: #a15b39; --wash: #f9ece2; }
     .icon {
       width: calc(2em - 2px);
       aspect-ratio: 1;
@@ -158,7 +153,7 @@
       flex: none;
       display: grid;
       place-items: center;
-      color: var(--mark);
+      color: var(--ink);
     }
     .icon::before {
       content: "";
