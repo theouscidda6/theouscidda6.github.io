@@ -4,7 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Selected publications | Théo Uscidda</title>
-  <link rel="stylesheet" href="publications.css?v=6">
+  <script>
+    if (new URLSearchParams(location.search).get('theme') === 'dark') {
+      document.documentElement.dataset.theme = 'dark';
+      document.addEventListener('DOMContentLoaded', () => {
+        for (const link of document.querySelectorAll('a.publications, a.home, a.self')) {
+          link.search = '?theme=dark';
+        }
+      });
+    }
+  </script>
+  <link rel="stylesheet" href="publications.css?v=7">
   <script src="figures.js?v=4" defer></script>
 </head>
 <body>
