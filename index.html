@@ -140,9 +140,14 @@
       transform: scaleX(.65);
       transition: opacity var(--fade), transform var(--fade);
     }
-    .scholar, .publications, .linkedin { --ink: #6387a9; --mark: #2176cc; --wash: #edf3f8; }
-    .cv, .twitter { --ink: #826667; --mark: #ab4768; --wash: #f4eeeb; }
-    .github, .email { --ink: #a15b39; --mark: #cc5017; --wash: #f9ece2; }
+    /* Left to right, including the staggered second row. */
+    .scholar      { --ink: #557fa7; --mark: #2e77bf; --wash: #edf3f8; }
+    .linkedin     { --ink: #64769e; --mark: #526eb1; --wash: #eff1f8; }
+    .publications { --ink: #766d91; --mark: #7663a1; --wash: #f2eff6; }
+    .twitter      { --ink: #896582; --mark: #935789; --wash: #f5eef3; }
+    .cv           { --ink: #97606a; --mark: #a75168; --wash: #f8edef; }
+    .email        { --ink: #9f5e51; --mark: #b55448; --wash: #f9ede8; }
+    .github       { --ink: #a15b39; --mark: #c05726; --wash: #f9ece2; }
     .icon {
       width: calc(2em - 2px);
       aspect-ratio: 1;
@@ -250,7 +255,7 @@
     <h1>Théo Uscidda</h1>
     <div class="bio">
       <p>I’m a research scientist at <span class="institution">Google <span class="brand">DeepMind<img src="assets/img/deepmind.svg" alt=""></span></span> <span class="team">working on Gemini security.</span></p>
-      <p>I obtained my PhD from <span class="institution">Institut Polytechnique de Paris</span>, working with <a href="https://scholar.google.com/citations?user=kQEydDMAAAAJ" target="_blank" rel="noopener">Marco Cuturi</a> (<a href="https://arxiv.org/pdf/2612.12713" target="_blank" rel="noopener">manuscript</a>, <a href="phd-defense/#/1" target="_blank" rel="noopener">slides</a>). During&nbsp;my&nbsp;PhD, I was a visiting student at <span class="institution">Helmholtz AI</span> in Munich. I also interned at the <span class="institution">Simons Foundation</span>, <span class="institution">Amazon</span>, and <span class="institution">Apple</span> in New&nbsp;York, and at <span class="institution">Google</span> in Zurich.</p>
+      <p>I obtained my PhD from <span class="institution">Institut Polytechnique de Paris</span>, working with <a href="https://scholar.google.com/citations?user=kQEydDMAAAAJ" target="_blank" rel="noopener">Marco Cuturi</a> (<a href="https://arxiv.org/pdf/2612.12713" target="_blank" rel="noopener">manuscript</a>, <a href="phd-defense/#/1" target="_blank" rel="noopener">slides</a>). I was a visiting student at <span class="institution">Helmholtz AI</span>. I also interned at the <span class="institution">Simons Foundation</span>, <span class="institution">Amazon</span>, <span class="institution">Apple</span>, and <span class="institution">Google</span>.</p>
     </div>
     <nav aria-label="Publications, profiles and contact">
       <div class="link-row">
