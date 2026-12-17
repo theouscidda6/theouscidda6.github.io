@@ -14,7 +14,7 @@
     }
     body { margin: 0; }
     main {
-      width: min(40rem, calc(100% - 2.5rem));
+      width: min(43rem, calc(100% - 2.5rem));
       box-sizing: border-box;
       min-height: 100svh;
       padding-block: 1.5rem;
@@ -63,6 +63,13 @@
       color: #34463d;
     }
     .bio p { margin: 0; text-wrap: pretty; }
+    .bio .brand { white-space: nowrap; }
+    .bio .brand img {
+      width: .92em;
+      height: .92em;
+      margin-left: .18em;
+      vertical-align: -.14em;
+    }
     /* Let the opening sentence set the width of the bio and its divider. */
     .bio p + p {
       contain: inline-size;
@@ -71,8 +78,11 @@
     }
     /* Georgia has no medium face. Add a little weight to its regular outlines. */
     .bio .institution { -webkit-text-stroke: .04em currentColor; }
+    @media (width > 25rem) {
+      .bio .team { white-space: nowrap; }
+    }
     @media (width > 30rem) {
-      .bio .institution, .bio .team { white-space: nowrap; }
+      .bio .institution { white-space: nowrap; }
     }
     .bio a {
       white-space: nowrap;
@@ -191,7 +201,11 @@
       .link-row a { min-width: 0; gap: .2rem; }
       nav .label { font-size: clamp(.925rem, 4.1vw, 1.0625rem); }
     }
+    @media (max-width: 25rem) {
+      .bio p:first-child { letter-spacing: -.015em; }
+    }
     @media (max-width: 22rem) {
+      .bio p:first-child { font-size: .92rem; letter-spacing: -.021em; }
       nav { font-size: 1rem; }
     }
     @media (max-width: 30rem) and (max-height: 44rem) {
@@ -235,7 +249,7 @@
     </div>
     <h1>Théo Uscidda</h1>
     <div class="bio">
-      <p>I am a research scientist at <span class="institution">Google DeepMind</span> <span class="team">on the Gemini security team.</span></p>
+      <p>I’m a research scientist at <span class="institution">Google <span class="brand">DeepMind<img src="assets/img/deepmind.svg" alt=""></span></span> <span class="team">on the <span class="brand">Gemini<img src="assets/img/gemini.svg" alt=""></span> security team.</span></p>
       <p>I obtained my PhD from <span class="institution">Institut Polytechnique de Paris</span>, working with <a href="https://scholar.google.com/citations?user=kQEydDMAAAAJ" target="_blank" rel="noopener">Marco Cuturi</a> (<a href="https://arxiv.org/pdf/2612.12713" target="_blank" rel="noopener">manuscript</a>, <a href="phd-defense/#/1" target="_blank" rel="noopener">slides</a>). During&nbsp;my&nbsp;PhD, I was a visiting student at <span class="institution">Helmholtz AI</span> in Munich. I also interned at the <span class="institution">Simons Foundation</span>, <span class="institution">Amazon</span>, and <span class="institution">Apple</span> in New&nbsp;York, and at <span class="institution">Google</span> in Zurich.</p>
     </div>
     <nav aria-label="Publications, profiles and contact">
