@@ -63,13 +63,6 @@
       color: #34463d;
     }
     .bio p { margin: 0; text-wrap: pretty; }
-    @media (max-width: 25rem) {
-      .bio { font-size: clamp(.9375rem, 5vw - .1rem, 1.125rem); }
-      .bio p:first-child { letter-spacing: -.02em; }
-    }
-    @media (max-width: 21rem) {
-      main { width: calc(100% - 1.75rem); }
-    }
     /* Let the opening sentence set the width of the bio and its divider. */
     .bio p + p {
       contain: inline-size;
@@ -119,15 +112,6 @@
     }
     .link-row a { grid-column: span 2; }
     .link-row:last-child a:first-child { grid-column: 2 / span 2; }
-    @media (max-width: 28rem) {
-      /* Each pair defines a top link. Publications needs more room than CV. */
-      nav { --half-columns: 1fr 1fr 1.42fr 1.42fr .64fr .64fr 1fr 1fr; }
-      .link-row { column-gap: 0; }
-      .link-row a { min-width: 0; margin-inline: 1px; }
-    }
-    @media (max-width: 370px) {
-      nav { width: calc(100vw - 24px); }
-    }
     nav .label {
       box-sizing: border-box;
       position: relative;
@@ -179,6 +163,43 @@
       outline: 2px solid var(--ink);
       outline-offset: 2px;
     }
+    @media (max-width: 30rem) {
+      main {
+        width: calc(100% - clamp(1.75rem, 10vw - .25rem, 2.75rem));
+        padding-block: 1rem;
+      }
+      .portrait { width: clamp(6rem, 18svh, 9.25rem); }
+      h1 { padding-block: clamp(1rem, 2.6svh, 1.5rem); font-size: 12.5vw; }
+      .bio { font-size: clamp(1rem, 4.5vw, 1.125rem); padding-top: 1rem; }
+      .bio p:first-child { text-align: center; letter-spacing: -.012em; }
+      .bio p + p { margin-top: .8rem; }
+      .bio .team { display: inline-block; max-width: 100%; white-space: normal; }
+      nav {
+        /* Keep X on the page axis and give Publications room on small screens. */
+        --half-columns: 1fr 1fr 1.2fr 1.2fr 1.2fr 1.2fr 1fr 1fr;
+        margin-top: 1.55rem;
+        row-gap: .55rem;
+        font-size: 1.125rem;
+      }
+      .link-row { column-gap: 0; }
+      .link-row a { min-width: 0; gap: .32rem; }
+      nav .label { font-size: clamp(.925rem, 4.1vw, 1.0625rem); }
+    }
+    @media (max-width: 22rem) {
+      .bio p:first-child { font-size: clamp(.9375rem, 4.65vw, 1rem); letter-spacing: -.018em; }
+      nav { font-size: 1rem; }
+    }
+    @media (max-width: 30rem) and (max-height: 44rem) {
+      main { padding-block: .75rem; }
+      h1 { padding-block: .85rem; }
+      .bio { line-height: 1.42; padding-top: .8rem; }
+      .bio p + p { margin-top: .6rem; }
+      nav { margin-top: 1.1rem; row-gap: .35rem; }
+    }
+    @media (max-width: 22rem) and (max-height: 37rem) {
+      .portrait { width: 5.5rem; }
+      nav { margin-top: .85rem; }
+    }
     @media (min-width: 48rem) and (max-height: 48rem) {
       nav { row-gap: .15em; }
     }
@@ -208,8 +229,8 @@
     </div>
     <h1>Théo Uscidda</h1>
     <div class="bio">
-      <p>I am a research scientist at <span class="institution">Google DeepMind</span> on the <span class="team">Gemini security team.</span></p>
-      <p>I obtained my PhD from <span class="institution">Institut Polytechnique de Paris</span>, working with <a href="https://scholar.google.com/citations?user=kQEydDMAAAAJ" target="_blank" rel="noopener">Marco Cuturi</a> (<a href="https://arxiv.org/pdf/2612.12713" target="_blank" rel="noopener">manuscript</a>, <a href="phd-defense/#/1">slides</a>). During my PhD, I was a visiting student at <span class="institution">Helmholtz AI</span> in Munich. I also interned at the <span class="institution">Simons Foundation</span>, <span class="institution">Amazon</span>, and <span class="institution">Apple</span> in New York, and at <span class="institution">Google</span> in Zurich.</p>
+      <p>I am a research scientist at <span class="institution">Google DeepMind</span> <span class="team">on the Gemini security team.</span></p>
+      <p>I obtained my PhD from <span class="institution">Institut Polytechnique de Paris</span>, working with <a href="https://scholar.google.com/citations?user=kQEydDMAAAAJ" target="_blank" rel="noopener">Marco Cuturi</a> (<a href="https://arxiv.org/pdf/2612.12713" target="_blank" rel="noopener">manuscript</a>, <a href="phd-defense/#/1">slides</a>). During&nbsp;my&nbsp;PhD, I was a visiting student at <span class="institution">Helmholtz AI</span> in Munich. I also interned at the <span class="institution">Simons Foundation</span>, <span class="institution">Amazon</span>, and <span class="institution">Apple</span> in New&nbsp;York, and at <span class="institution">Google</span> in Zurich.</p>
     </div>
     <nav aria-label="Publications, profiles and contact">
       <div class="link-row">
