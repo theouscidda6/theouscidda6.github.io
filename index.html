@@ -95,11 +95,11 @@
       display: grid;
       --half-columns: repeat(8, minmax(0, 1fr));
       --fade: .26s cubic-bezier(.25, .6, .35, 1);
-      width: min(100%, 34rem);
+      width: min(100%, 30.5rem);
       justify-self: center;
       grid-template-columns: minmax(0, 1fr);
       margin-top: clamp(1.85rem, 2.5vw, 2.125rem);
-      row-gap: .2em;
+      row-gap: .1em;
       font-size: clamp(1rem, 4.4vw, 1.25rem);
     }
     nav a {
@@ -107,7 +107,7 @@
       display: flex;
       align-items: center;
       flex-direction: column;
-      gap: .34em;
+      gap: .26em;
       padding: 0;
       color: #2c3932;
       line-height: 1.2;
@@ -143,11 +143,11 @@
     /* Colors follow the horizontal position across both rows. */
     .scholar      { --ink: #6387a9; --wash: #edf3f8; }
     .linkedin     { --ink: #6a7d9c; --wash: #eff1f6; }
-    .publications { --ink: #79718a; --wash: #f2eff2; }
+    .cv           { --ink: #79718a; --wash: #f2eff2; }
     .twitter      { --ink: #826667; --wash: #f4eeeb; }
-    .cv           { --ink: #8f6159; --wash: #f6ede8; }
-    .email        { --ink: #995e48; --wash: #f8ece5; }
-    .github       { --ink: #a15b39; --wash: #f9ece2; }
+    .publications { --ink: #8f6159; --wash: #f6ede8; }
+    .github       { --ink: #995e48; --wash: #f8ece5; }
+    .email        { --ink: #a15b39; --wash: #f9ece2; }
     .icon {
       width: calc(2em - 2px);
       aspect-ratio: 1;
@@ -199,12 +199,15 @@
         /* Keep X on the page axis and give Publications room on small screens. */
         --half-columns: 1fr 1fr 1.2fr 1.2fr 1.2fr 1.2fr 1fr 1fr;
         margin-top: 2.15rem;
-        row-gap: .375rem;
+        row-gap: .2rem;
         font-size: 1.125rem;
       }
       .link-row { column-gap: 0; }
       .link-row a { min-width: 0; gap: .2rem; }
       nav .label { font-size: clamp(.925rem, 4.1vw, 1.0625rem); }
+    }
+    @media (22rem < width <= 30rem) {
+      nav { width: 96%; }
     }
     @media (max-width: 25rem) {
       .bio p:first-child { letter-spacing: -.015em; }
@@ -218,7 +221,7 @@
       h1 { padding-block: .85rem; }
       .bio { line-height: 1.42; padding-top: .8rem; }
       .bio p + p { margin-top: .6rem; }
-      nav { margin-top: 1.65rem; row-gap: .2rem; }
+      nav { margin-top: 1.65rem; row-gap: .125rem; }
     }
     @media (max-width: 22rem) and (max-height: 37rem) {
       .portrait { width: 5.5rem; }
@@ -267,17 +270,6 @@
           </span>
           <span class="label">Scholar</span>
         </a>
-        <a target="_self" class="publications" href="selected-publications/index.html" aria-label="Selected publications">
-          <span class="icon" aria-hidden="true">
-            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
-              <path d="M3 6.5Q9 5 14 8.5Q19 5 25 6.5V21Q19 19.5 14 23Q9 19.5 3 21Z" fill="currentColor" fill-opacity=".08"/>
-              <path d="M14 8.5V23"/>
-              <path d="M6.5 10.5Q9 10.5 11 11.5M6.5 14.5Q9 14.5 11 15.5" stroke-width="1.5"/>
-              <path d="M18 6.5V14L20 12.5L22 14V6Z" fill="currentColor" stroke="none"/>
-            </svg>
-          </span>
-          <span class="label">Publications</span>
-        </a>
         <a target="_blank" rel="noopener" class="cv" href="https://docs.google.com/document/d/17xMRCzxdAnz4kyvqPp7wn7TnpkReX-EwUg9T0t6s3rw/preview" aria-label="Curriculum vitae">
           <span class="icon" aria-hidden="true">
             <svg viewBox="0 0 28 28" fill="currentColor">
@@ -289,9 +281,26 @@
           </span>
           <span class="label">CV</span>
         </a>
-        <a target="_blank" rel="noopener" class="github" href="https://github.com/theouscidda6">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span>
-          <span class="label">GitHub</span>
+        <a target="_self" class="publications" href="selected-publications/index.html" aria-label="Selected publications">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+              <path d="M3 6.5Q9 5 14 8.5Q19 5 25 6.5V21Q19 19.5 14 23Q9 19.5 3 21Z" fill="currentColor" fill-opacity=".08"/>
+              <path d="M14 8.5V23"/>
+              <path d="M6.5 10.5Q9 10.5 11 11.5M6.5 14.5Q9 14.5 11 15.5" stroke-width="1.5"/>
+              <path d="M18 6.5V14L20 12.5L22 14V6Z" fill="currentColor" stroke="none"/>
+            </svg>
+          </span>
+          <span class="label">Publications</span>
+        </a>
+        <a target="_blank" rel="noopener" class="email" href="mailto:theo.uscidda@gmail.com">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+              <rect x="3" y="6" width="22" height="16" rx="1" fill="currentColor" fill-opacity=".08"/>
+              <path d="M3.5 6.5 14 15 24.5 6.5M3.5 21.5 11 14M24.5 21.5 17 14" stroke-width="1.6"/>
+              <circle cx="14" cy="15" r="3" fill="currentColor" stroke="none"/>
+            </svg>
+          </span>
+          <span class="label">Email</span>
         </a>
       </div>
       <div class="link-row">
@@ -303,15 +312,9 @@
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.835L0 1.154h7.594l5.243 6.932 6.064-6.933zm-1.29 19.49h2.039L6.487 3.24H4.3l13.311 17.403z"/></svg></span>
           <span class="label">X</span>
         </a>
-        <a target="_blank" rel="noopener" class="email" href="mailto:theo.uscidda@gmail.com">
-          <span class="icon" aria-hidden="true">
-            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
-              <rect x="3" y="6" width="22" height="16" rx="1" fill="currentColor" fill-opacity=".08"/>
-              <path d="M3.5 6.5 14 15 24.5 6.5M3.5 21.5 11 14M24.5 21.5 17 14" stroke-width="1.6"/>
-              <circle cx="14" cy="15" r="3" fill="currentColor" stroke="none"/>
-            </svg>
-          </span>
-          <span class="label">Email</span>
+        <a target="_blank" rel="noopener" class="github" href="https://github.com/theouscidda6">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span>
+          <span class="label">GitHub</span>
         </a>
       </div>
     </nav>
