@@ -62,11 +62,18 @@
       text-align: left;
       color: #34463d;
     }
-    .bio p { margin: 0; }
+    .bio p { margin: 0; text-wrap: pretty; }
     /* Let the opening sentence set the width of the bio and its divider. */
-    .bio p + p { contain: inline-size; margin-top: .55rem; }
+    .bio p + p {
+      contain: inline-size;
+      margin-top: .55rem;
+      letter-spacing: -.005em;
+    }
     /* Georgia has no medium face. Add a little weight to its regular outlines. */
     .bio .institution { -webkit-text-stroke: .04em currentColor; }
+    @media (min-width: 19rem) {
+      .bio .institution, .bio .team { white-space: nowrap; }
+    }
     .bio a {
       white-space: nowrap;
       color: inherit;
@@ -77,6 +84,7 @@
     nav {
       display: grid;
       --half-columns: repeat(8, minmax(0, 1fr));
+      --fade: .26s cubic-bezier(.25, .6, .35, 1);
       width: min(100%, 36rem);
       justify-self: center;
       grid-template-columns: minmax(0, 1fr);
@@ -95,7 +103,7 @@
       line-height: 1.2;
       text-decoration: none;
       --label-accent: color-mix(in srgb, var(--ink) 78%, #191b20);
-      transition: color .18s ease;
+      transition: color var(--fade);
     }
     .link-row {
       display: grid;
@@ -128,7 +136,8 @@
       height: 1px;
       background: var(--ink);
       opacity: 0;
-      transition: opacity .18s ease;
+      transform: scaleX(.65);
+      transition: opacity var(--fade), transform var(--fade);
     }
     .scholar, .publications, .linkedin { --ink: #6387a9; --wash: #edf3f8; }
     .cv, .twitter { --ink: #826667; --wash: #f4eeeb; }
@@ -139,7 +148,7 @@
       position: relative;
       border-radius: 50%;
       background-color: var(--wash);
-      transition: background-color .18s ease, color .18s ease;
+      transition: background-color var(--fade), color var(--fade);
       flex: none;
       display: grid;
       place-items: center;
@@ -167,14 +176,14 @@
       nav { row-gap: .15em; }
     }
     nav a:is(:focus-visible, :active) { color: var(--label-accent); }
-    nav a:is(:focus-visible, :active) .label::after { opacity: 1; }
+    nav a:is(:focus-visible, :active) .label::after { opacity: 1; transform: scaleX(1); }
     nav a:is(:focus-visible, :active) .icon {
       background-color: var(--ink);
       color: white;
     }
     @media (hover: hover) {
       nav a:hover { color: var(--label-accent); }
-      nav a:hover .label::after { opacity: 1; }
+      nav a:hover .label::after { opacity: 1; transform: scaleX(1); }
       nav a:hover .icon {
         background-color: var(--ink);
         color: white;
@@ -192,7 +201,7 @@
     </div>
     <h1>Théo Uscidda</h1>
     <div class="bio">
-      <p>I am a research scientist at <span class="institution">Google DeepMind</span> on the Gemini security team.</p>
+      <p>I am a research scientist at <span class="institution">Google DeepMind</span> on the <span class="team">Gemini security team.</span></p>
       <p>I obtained my PhD from <span class="institution">Institut Polytechnique de Paris</span>, working with <a href="https://scholar.google.com/citations?user=kQEydDMAAAAJ" target="_blank" rel="noopener">Marco Cuturi</a> (<a href="https://arxiv.org/pdf/2612.12713" target="_blank" rel="noopener">manuscript</a>, <a href="phd-defense/#/1">slides</a>). During my PhD, I was a visiting student at <span class="institution">Helmholtz AI</span> in Munich. I also interned at the <span class="institution">Simons Foundation</span>, <span class="institution">Amazon</span>, and <span class="institution">Apple</span> in New York, and at <span class="institution">Google</span> in Zurich.</p>
     </div>
     <nav aria-label="Publications, profiles and contact">
