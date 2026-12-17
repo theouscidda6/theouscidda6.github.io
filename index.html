@@ -99,7 +99,7 @@
       justify-self: center;
       grid-template-columns: minmax(0, 1fr);
       margin-top: clamp(1.85rem, 2.5vw, 2.125rem);
-      row-gap: .35em;
+      row-gap: .2em;
       font-size: clamp(1rem, 4.4vw, 1.25rem);
     }
     nav a {
@@ -199,7 +199,7 @@
         /* Keep X on the page axis and give Publications room on small screens. */
         --half-columns: 1fr 1fr 1.2fr 1.2fr 1.2fr 1.2fr 1fr 1fr;
         margin-top: 2.15rem;
-        row-gap: .55rem;
+        row-gap: .375rem;
         font-size: 1.125rem;
       }
       .link-row { column-gap: 0; }
@@ -218,7 +218,7 @@
       h1 { padding-block: .85rem; }
       .bio { line-height: 1.42; padding-top: .8rem; }
       .bio p + p { margin-top: .6rem; }
-      nav { margin-top: 1.65rem; row-gap: .35rem; }
+      nav { margin-top: 1.65rem; row-gap: .2rem; }
     }
     @media (max-width: 22rem) and (max-height: 37rem) {
       .portrait { width: 5.5rem; }
@@ -226,7 +226,7 @@
       main { padding-bottom: .325rem; }
     }
     @media (min-width: 48rem) and (max-height: 48rem) {
-      nav { row-gap: .15em; }
+      nav { row-gap: .05em; }
     }
     nav a:is(:focus-visible, :active) { color: var(--label-accent); }
     nav a:is(:focus-visible, :active) .label::after { opacity: 1; transform: scaleX(1); }
