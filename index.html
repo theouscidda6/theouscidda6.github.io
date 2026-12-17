@@ -71,7 +71,7 @@
     }
     /* Georgia has no medium face. Add a little weight to its regular outlines. */
     .bio .institution { -webkit-text-stroke: .04em currentColor; }
-    @media (min-width: 19rem) {
+    @media (width > 30rem) {
       .bio .institution, .bio .team { white-space: nowrap; }
     }
     .bio a {
@@ -174,10 +174,12 @@
       }
       .portrait { width: clamp(6rem, 18svh, 9.25rem); }
       h1 { padding-block: clamp(1rem, 2.6svh, 1.5rem); font-size: 12.5vw; }
-      .bio { font-size: clamp(1rem, 4.5vw, 1.125rem); padding-top: 1rem; }
-      .bio p:first-child { text-align: center; letter-spacing: -.012em; }
+      .bio {
+        font-size: clamp(1rem, 4.5vw, 1.125rem);
+        padding-top: 1rem;
+        letter-spacing: -.005em;
+      }
       .bio p + p { margin-top: .8rem; }
-      .bio .team { display: inline-block; max-width: 100%; white-space: normal; }
       nav {
         /* Keep X on the page axis and give Publications room on small screens. */
         --half-columns: 1fr 1fr 1.2fr 1.2fr 1.2fr 1.2fr 1fr 1fr;
@@ -190,7 +192,6 @@
       nav .label { font-size: clamp(.925rem, 4.1vw, 1.0625rem); }
     }
     @media (max-width: 22rem) {
-      .bio p:first-child { font-size: clamp(.9375rem, 4.65vw, 1rem); letter-spacing: -.018em; }
       nav { font-size: 1rem; }
     }
     @media (max-width: 30rem) and (max-height: 44rem) {
