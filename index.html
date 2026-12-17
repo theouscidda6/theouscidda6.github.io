@@ -88,7 +88,7 @@
       width: min(100%, 36rem);
       justify-self: center;
       grid-template-columns: minmax(0, 1fr);
-      margin-top: calc(clamp(.85rem, 2.5vw, 1.2rem) + .5rem);
+      margin-top: clamp(1.85rem, 2.5vw, 2.125rem);
       row-gap: .35em;
       font-size: clamp(1rem, 4.4vw, 1.25rem);
     }
@@ -97,7 +97,7 @@
       display: flex;
       align-items: center;
       flex-direction: column;
-      gap: .5em;
+      gap: .34em;
       padding: 0;
       color: #2c3932;
       line-height: 1.2;
@@ -134,8 +134,8 @@
     .cv, .twitter { --ink: #826667; --wash: #f4eeeb; }
     .github, .email { --ink: #a15b39; --wash: #f9ece2; }
     .icon {
-      width: 1.75em;
-      height: 1.75em;
+      width: 1.91em;
+      height: 1.91em;
       position: relative;
       border-radius: 50%;
       background-color: var(--wash);
@@ -177,12 +177,12 @@
       nav {
         /* Keep X on the page axis and give Publications room on small screens. */
         --half-columns: 1fr 1fr 1.2fr 1.2fr 1.2fr 1.2fr 1fr 1fr;
-        margin-top: 1.55rem;
+        margin-top: 1.9rem;
         row-gap: .55rem;
         font-size: 1.125rem;
       }
       .link-row { column-gap: 0; }
-      .link-row a { min-width: 0; gap: .32rem; }
+      .link-row a { min-width: 0; gap: .2rem; }
       nav .label { font-size: clamp(.925rem, 4.1vw, 1.0625rem); }
     }
     @media (max-width: 22rem) {
@@ -194,11 +194,12 @@
       h1 { padding-block: .85rem; }
       .bio { line-height: 1.42; padding-top: .8rem; }
       .bio p + p { margin-top: .6rem; }
-      nav { margin-top: 1.1rem; row-gap: .35rem; }
+      nav { margin-top: 1.4rem; row-gap: .35rem; }
     }
     @media (max-width: 22rem) and (max-height: 37rem) {
       .portrait { width: 5.5rem; }
-      nav { margin-top: .85rem; }
+      nav { margin-top: 1.05rem; }
+      main { padding-bottom: .45rem; }
     }
     @media (min-width: 48rem) and (max-height: 48rem) {
       nav { row-gap: .15em; }
