@@ -4,11 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Théo Uscidda</title>
+  <link rel="preload" href="assets/fonts/source-serif-4/roman.woff2" as="font" type="font/woff2" crossorigin>
   <style>
+    @font-face {
+      font-family: "Source Serif 4";
+      src: url("assets/fonts/source-serif-4/roman.woff2") format("woff2");
+      font-weight: 200 900;
+      font-display: swap;
+    }
     :root {
       color-scheme: light;
       --divider: 1px solid #c6cbc1;
-      font-family: Georgia, serif;
+      font-family: "Source Serif 4", Georgia, serif;
+      font-variation-settings: "opsz" 21;
       color: #24352e;
       background: #faf9f5;
     }
@@ -39,14 +47,15 @@
       height: auto;
       left: -2.5%;
       top: -12%;
-      filter: saturate(.88);
+      filter: saturate(.81);
     }
     h1 {
       margin: 0;
       padding-block: 1.75rem;
       font-size: clamp(2.7rem, 12vw, 4.65rem);
-      font-weight: 400;
-      letter-spacing: -.045em;
+      font-weight: 430;
+      font-variation-settings: "opsz" 36;
+      letter-spacing: -.035em;
       line-height: 1.08;
     }
     .bio, nav .label {
@@ -76,8 +85,8 @@
       margin-top: .55rem;
       letter-spacing: -.005em;
     }
-    /* Georgia has no medium face. Add a little weight to its regular outlines. */
-    .bio .institution { -webkit-text-stroke: .04em currentColor; }
+    .bio .institution { font-weight: 525; }
+    .bio p:first-child .institution { white-space: nowrap; }
     @media (width > 25rem) {
       .bio .team { white-space: nowrap; }
     }
@@ -164,7 +173,7 @@
       content: "";
       position: absolute;
       inset: -1px;
-      border: 1px solid color-mix(in srgb, var(--ink) 32%, transparent);
+      border: 1px solid color-mix(in srgb, var(--ink) 14%, transparent);
       border-radius: inherit;
       pointer-events: none;
     }
@@ -176,8 +185,9 @@
       stroke-linecap: round;
     }
     .linkedin svg { width: 1em; }
-    .github svg { width: calc(1em + 4px); }
-    .publications svg, .cv svg, .email svg { width: min(28px, 2em - 8px); }
+    .twitter svg { width: calc(1em + 1px); }
+    .publications svg { width: min(28px, 2em - 8px); }
+    .cv svg, .email svg { width: min(26px, 2em - 9px); }
     nav a:focus-visible {
       outline: 2px solid var(--ink);
       outline-offset: 2px;
@@ -204,11 +214,11 @@
       .link-row a { min-width: 0; }
       nav .label { font-size: clamp(.925rem, 4.1vw, 1.0625rem); }
     }
-    @media (max-width: 25rem) {
-      .bio p:first-child { letter-spacing: -.015em; }
+    @media (max-width: 30rem) {
+      .bio p:first-child { font-size: clamp(.875rem, 4.38vw, 1.125rem); letter-spacing: -.012em; }
     }
     @media (max-width: 22rem) {
-      .bio p:first-child { font-size: .92rem; letter-spacing: -.021em; }
+      .bio p:first-child { font-size: .91rem; letter-spacing: -.017em; }
       nav { font-size: 1rem; }
     }
     @media (max-width: 30rem) and (max-height: 44rem) {
