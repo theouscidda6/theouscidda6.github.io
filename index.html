@@ -95,7 +95,7 @@
       display: grid;
       --half-columns: repeat(8, minmax(0, 1fr));
       --fade: .26s cubic-bezier(.25, .6, .35, 1);
-      width: min(100%, 27rem);
+      width: min(100%, 31.5rem);
       justify-self: center;
       grid-template-columns: minmax(0, 1fr);
       margin-top: clamp(1.85rem, 2.5vw, 2.125rem);
@@ -203,9 +203,6 @@
       .link-row { column-gap: 0; }
       .link-row a { min-width: 0; }
       nav .label { font-size: clamp(.925rem, 4.1vw, 1.0625rem); }
-    }
-    @media (22rem < width <= 30rem) {
-      nav { width: min(94%, 24rem); }
     }
     @media (max-width: 25rem) {
       .bio p:first-child { letter-spacing: -.015em; }
