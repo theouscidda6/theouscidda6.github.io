@@ -63,6 +63,13 @@
       color: #34463d;
     }
     .bio p { margin: 0; text-wrap: pretty; }
+    @media (max-width: 25rem) {
+      .bio { font-size: clamp(.9375rem, 5vw - .1rem, 1.125rem); }
+      .bio p:first-child { letter-spacing: -.02em; }
+    }
+    @media (max-width: 21rem) {
+      main { width: calc(100% - 1.75rem); }
+    }
     /* Let the opening sentence set the width of the bio and its divider. */
     .bio p + p {
       contain: inline-size;
