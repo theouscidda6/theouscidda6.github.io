@@ -140,9 +140,14 @@
       transform: scaleX(.65);
       transition: opacity var(--fade), transform var(--fade);
     }
-    .scholar, .publications, .linkedin { --ink: #6387a9; --wash: #edf3f8; }
-    .cv, .twitter { --ink: #826667; --wash: #f4eeeb; }
-    .github, .email { --ink: #a15b39; --wash: #f9ece2; }
+    /* Colors follow the horizontal position across both rows. */
+    .scholar      { --ink: #6387a9; --wash: #edf3f8; }
+    .linkedin     { --ink: #6a7d9c; --wash: #eff1f6; }
+    .publications { --ink: #79718a; --wash: #f2eff2; }
+    .twitter      { --ink: #826667; --wash: #f4eeeb; }
+    .cv           { --ink: #8f6159; --wash: #f6ede8; }
+    .email        { --ink: #995e48; --wash: #f8ece5; }
+    .github       { --ink: #a15b39; --wash: #f9ece2; }
     .icon {
       width: calc(2em - 2px);
       aspect-ratio: 1;
