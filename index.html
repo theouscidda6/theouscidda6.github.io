@@ -51,9 +51,10 @@
     }
     h1 {
       margin: 0;
-      padding-block: 1.75rem;
-      font-size: clamp(2.7rem, 12vw, 4.65rem);
-      font-weight: 430;
+      --name-space: 1.75rem;
+      padding-block: var(--name-space) calc(var(--name-space) - .03em);
+      font-size: clamp(2.592rem, 11.52vw, 4.464rem);
+      font-weight: 400;
       font-variation-settings: "opsz" 36;
       letter-spacing: -.035em;
       line-height: 1.08;
@@ -198,7 +199,7 @@
         padding-block: 1rem;
       }
       .portrait { width: clamp(6rem, 18svh, 9.25rem); }
-      h1 { padding-block: clamp(1rem, 2.6svh, 1.5rem); font-size: 12.5vw; }
+      h1 { --name-space: clamp(1rem, 2.6svh, 1.5rem); font-size: 12.125vw; }
       .bio {
         font-size: clamp(1rem, 4.5vw, 1.125rem);
         padding-top: 1rem;
@@ -223,7 +224,7 @@
     }
     @media (max-width: 30rem) and (max-height: 44rem) {
       main { padding-block: .75rem; }
-      h1 { padding-block: .85rem; }
+      h1 { --name-space: .85rem; }
       .bio { line-height: 1.42; padding-top: .8rem; }
       .bio p + p { margin-top: .6rem; }
       nav { margin-top: 1.65rem; }
